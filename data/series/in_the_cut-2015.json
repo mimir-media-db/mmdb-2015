@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "id": "s_in_the_cut_2015",
+  "title": "In The Cut",
+  "start_year": 2015,
+  "end_year": null,
+  "external_ids": {
+    "wikidata": "Q22678089",
+    "imdb": "tt4759792",
+    "tmdb": 85876
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 1,
+  "total_episodes": 6,
+  "genres": [
+    "Comedy"
+  ],
+  "is_adult": false,
+  "countries": [
+    "US"
+  ]
+}

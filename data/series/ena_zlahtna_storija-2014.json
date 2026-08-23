@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "id": "s_ena_zlahtna_storija_2014",
+  "title": "Ena zlahtna storija",
+  "start_year": 2014,
+  "end_year": null,
+  "external_ids": {
+    "wikidata": "Q20524277",
+    "imdb": "tt5046672",
+    "tmdb": 70655
+  },
+  "last_updated": "2026-08-23",
+  "genres": [
+    "Comedy",
+    "Drama",
+    "Romance"
+  ],
+  "is_adult": false,
+  "countries": [
+    "SI"
+  ]
+}

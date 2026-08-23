@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "id": "s_que_no_me_dejas_2015",
+  "title": "A que no me dejas",
+  "start_year": 2015,
+  "end_year": 2016,
+  "external_ids": {
+    "wikidata": "Q19871355",
+    "imdb": "tt4872292",
+    "tmdb": 63441
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 1,
+  "total_episodes": 141,
+  "genres": [
+    "Drama"
+  ],
+  "is_adult": false,
+  "countries": [
+    "MX"
+  ]
+}

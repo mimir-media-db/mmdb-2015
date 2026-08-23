@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "id": "s_we_have_issues_2015",
+  "title": "We Have Issues",
+  "start_year": 2015,
+  "end_year": 2015,
+  "external_ids": {
+    "wikidata": "Q20979439",
+    "imdb": "tt5161806"
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 1,
+  "total_episodes": 4,
+  "genres": [
+    "Comedy",
+    "Talk-Show"
+  ],
+  "is_adult": false,
+  "countries": [
+    "US"
+  ]
+}

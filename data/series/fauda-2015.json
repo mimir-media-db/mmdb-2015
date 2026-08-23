@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "id": "s_fauda_2015",
+  "title": "Fauda",
+  "start_year": 2015,
+  "end_year": null,
+  "external_ids": {
+    "wikidata": "Q19319517",
+    "imdb": "tt4565380",
+    "tmdb": 69557
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 4,
+  "total_episodes": 48,
+  "genres": [
+    "Action",
+    "Crime",
+    "Drama"
+  ],
+  "is_adult": false,
+  "countries": [
+    "IL"
+  ]
+}

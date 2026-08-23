@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "s_retorno_a_lilifor_2015",
+  "title": "Retorno a Lilifor",
+  "start_year": 2015,
+  "end_year": 2015,
+  "external_ids": {
+    "wikidata": "Q21483834"
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 1,
+  "total_episodes": 7,
+  "genres": [
+    "sketch show"
+  ],
+  "is_adult": false,
+  "countries": [
+    "ES"
+  ]
+}

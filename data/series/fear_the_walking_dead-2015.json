@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "id": "s_fear_the_walking_dead_2015",
+  "title": "Fear the Walking Dead",
+  "start_year": 2015,
+  "end_year": 2023,
+  "external_ids": {
+    "wikidata": "Q18844725",
+    "imdb": "tt3743822",
+    "tmdb": 62286
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 8,
+  "total_episodes": 113,
+  "genres": [
+    "Drama",
+    "Horror",
+    "Sci-Fi"
+  ],
+  "is_adult": false,
+  "countries": [
+    "US"
+  ]
+}

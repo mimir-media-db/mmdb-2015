@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "id": "s_magicians_2015",
+  "title": "The Magicians",
+  "start_year": 2015,
+  "end_year": 2020,
+  "external_ids": {
+    "wikidata": "Q20642677",
+    "imdb": "tt4254242",
+    "tmdb": 64432
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 5,
+  "total_episodes": 65,
+  "genres": [
+    "Drama",
+    "Fantasy",
+    "Mystery"
+  ],
+  "is_adult": false,
+  "countries": [
+    "US"
+  ]
+}

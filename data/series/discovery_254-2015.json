@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "id": "s_discovery_254_2015",
+  "title": "Discovery +254",
+  "start_year": 2015,
+  "end_year": 2015,
+  "external_ids": {
+    "wikidata": "Q20856883"
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 2,
+  "total_episodes": 26,
+  "countries": [
+    "KE"
+  ]
+}

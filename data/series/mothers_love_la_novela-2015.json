@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "id": "s_mothers_love_la_novela_2015",
+  "title": "Mother's Love la novela",
+  "start_year": 2015,
+  "end_year": 2015,
+  "external_ids": {
+    "wikidata": "Q20898597",
+    "imdb": "tt8630708",
+    "tmdb": 197264
+  },
+  "last_updated": "2026-08-23",
+  "total_episodes": 74,
+  "genres": [
+    "Drama",
+    "Thriller"
+  ],
+  "is_adult": false,
+  "countries": [
+    "PE"
+  ]
+}

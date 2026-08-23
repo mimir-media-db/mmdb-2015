@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "id": "s_pompidou_2015",
+  "title": "Pompidou",
+  "start_year": 2015,
+  "end_year": 2015,
+  "external_ids": {
+    "wikidata": "Q17017968",
+    "imdb": "tt2811472",
+    "tmdb": 46954
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 1,
+  "total_episodes": 6,
+  "genres": [
+    "Comedy"
+  ],
+  "is_adult": false,
+  "countries": [
+    "GB"
+  ]
+}

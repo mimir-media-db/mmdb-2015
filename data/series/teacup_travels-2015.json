@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "id": "s_teacup_travels_2015",
+  "title": "Teacup Travels",
+  "start_year": 2015,
+  "end_year": null,
+  "external_ids": {
+    "wikidata": "Q19363461",
+    "imdb": "tt4385236",
+    "tmdb": 245831
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 2,
+  "total_episodes": 25,
+  "genres": [
+    "Drama",
+    "Family"
+  ],
+  "is_adult": false,
+  "countries": [
+    "GB"
+  ]
+}

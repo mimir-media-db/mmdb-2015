@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "id": "s_tatau_2015",
+  "title": "Tatau",
+  "start_year": 2015,
+  "end_year": 2015,
+  "external_ids": {
+    "wikidata": "Q19838195",
+    "imdb": "tt4122348",
+    "tmdb": 62330
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 1,
+  "total_episodes": 8,
+  "genres": [
+    "Mystery",
+    "Sci-Fi"
+  ],
+  "is_adult": false,
+  "countries": [
+    "GB"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "id": "s_four_2015",
+  "title": "The Four",
+  "start_year": 2015,
+  "end_year": 2015,
+  "external_ids": {
+    "wikidata": "Q11036371",
+    "imdb": "tt6979188",
+    "tmdb": 83905
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 1,
+  "total_episodes": 48,
+  "genres": [
+    "Drama",
+    "Fantasy"
+  ],
+  "is_adult": false,
+  "countries": [
+    "CN"
+  ]
+}

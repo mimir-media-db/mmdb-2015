@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "id": "s_open_slather_2015",
+  "title": "Open Slather",
+  "start_year": 2015,
+  "end_year": 2015,
+  "external_ids": {
+    "wikidata": "Q19798747",
+    "imdb": "tt4582410",
+    "tmdb": 62777
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 1,
+  "total_episodes": 20,
+  "genres": [
+    "Comedy"
+  ],
+  "is_adult": false,
+  "countries": [
+    "AU"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "id": "s_healing_hearts_2015",
+  "title": "Healing Hearts",
+  "start_year": 2015,
+  "end_year": 2015,
+  "external_ids": {
+    "wikidata": "Q18758152",
+    "imdb": "tt6826388",
+    "tmdb": 221304
+  },
+  "last_updated": "2026-08-23",
+  "total_episodes": 89,
+  "genres": [
+    "Action",
+    "Crime",
+    "Drama"
+  ],
+  "is_adult": false,
+  "countries": [
+    "PH"
+  ]
+}

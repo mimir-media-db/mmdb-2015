@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "id": "s_jalaleddin_2015",
+  "title": "Jalaleddin",
+  "start_year": 2015,
+  "end_year": 2015,
+  "external_ids": {
+    "wikidata": "Q20109976",
+    "imdb": "tt23836910"
+  },
+  "last_updated": "2026-08-23",
+  "total_episodes": 11,
+  "genres": [
+    "Biography",
+    "Drama",
+    "History"
+  ],
+  "is_adult": false,
+  "countries": [
+    "IR"
+  ]
+}

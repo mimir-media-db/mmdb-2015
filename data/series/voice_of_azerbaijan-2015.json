@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "id": "s_voice_of_azerbaijan_2015",
+  "title": "The Voice of Azerbaijan",
+  "start_year": 2015,
+  "end_year": null,
+  "external_ids": {
+    "wikidata": "Q21127551"
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 1,
+  "total_episodes": 17,
+  "countries": [
+    "AZ"
+  ]
+}

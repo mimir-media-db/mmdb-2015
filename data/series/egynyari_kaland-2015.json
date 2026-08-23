@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "id": "s_egynyari_kaland_2015",
+  "title": "Egynyári kaland",
+  "start_year": 2015,
+  "end_year": 2019,
+  "external_ids": {
+    "wikidata": "Q19833877",
+    "imdb": "tt4599252",
+    "tmdb": 62351
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 4,
+  "total_episodes": 26,
+  "genres": [
+    "Comedy",
+    "Drama",
+    "Romance"
+  ],
+  "is_adult": false,
+  "countries": [
+    "HU"
+  ]
+}

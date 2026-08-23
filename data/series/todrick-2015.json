@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "s_todrick_2015",
+  "title": "Todrick",
+  "start_year": 2015,
+  "end_year": 2015,
+  "external_ids": {
+    "wikidata": "Q85809909",
+    "imdb": "tt4635268",
+    "tmdb": 62885
+  },
+  "last_updated": "2026-08-23",
+  "genres": [
+    "Musical"
+  ],
+  "is_adult": false,
+  "countries": [
+    "US"
+  ]
+}

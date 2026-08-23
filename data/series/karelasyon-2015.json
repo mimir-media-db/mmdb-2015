@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "id": "s_karelasyon_2015",
+  "title": "Karelasyon",
+  "start_year": 2015,
+  "end_year": 2017,
+  "external_ids": {
+    "wikidata": "Q20058631",
+    "imdb": "tt4598844",
+    "tmdb": 82116
+  },
+  "last_updated": "2026-08-23",
+  "total_episodes": 108,
+  "genres": [
+    "Crime",
+    "Drama",
+    "Romance"
+  ],
+  "is_adult": false,
+  "countries": [
+    "PH"
+  ]
+}

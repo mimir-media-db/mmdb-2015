@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "id": "s_amigos_2014",
+  "title": "Amigo's",
+  "start_year": 2014,
+  "end_year": 2014,
+  "external_ids": {
+    "wikidata": "Q22041660",
+    "imdb": "tt3641514",
+    "tmdb": 93809
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 1,
+  "total_episodes": 10,
+  "genres": [
+    "Drama"
+  ],
+  "is_adult": false,
+  "countries": [
+    "BE"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "id": "s_mare_2015",
+  "title": "Mare",
+  "start_year": 2015,
+  "end_year": 2015,
+  "external_ids": {
+    "wikidata": "Q17221167",
+    "imdb": "tt3716466",
+    "tmdb": 84895
+  },
+  "last_updated": "2026-08-23",
+  "total_episodes": 156,
+  "genres": [
+    "Comedy",
+    "Drama",
+    "Family"
+  ],
+  "is_adult": false,
+  "countries": [
+    "JP"
+  ]
+}

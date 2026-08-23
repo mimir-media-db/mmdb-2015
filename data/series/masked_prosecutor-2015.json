@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "id": "s_masked_prosecutor_2015",
+  "title": "Masked Prosecutor",
+  "start_year": 2015,
+  "end_year": 2015,
+  "external_ids": {
+    "wikidata": "Q19794709",
+    "imdb": "tt4706172",
+    "tmdb": 62714
+  },
+  "last_updated": "2026-08-23",
+  "total_episodes": 16,
+  "genres": [
+    "Action",
+    "Comedy"
+  ],
+  "is_adult": false,
+  "countries": [
+    "KR"
+  ]
+}

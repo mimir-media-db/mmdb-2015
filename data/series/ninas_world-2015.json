@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "id": "s_ninas_world_2015",
+  "title": "Nina's World",
+  "start_year": 2015,
+  "end_year": 2018,
+  "external_ids": {
+    "wikidata": "Q23001037",
+    "imdb": "tt5899102",
+    "tmdb": 81348
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 2,
+  "total_episodes": 52,
+  "genres": [
+    "Animation",
+    "Family"
+  ],
+  "is_adult": false,
+  "countries": [
+    "CA",
+    "US"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "id": "s_tarikhona_fakhrona_2015",
+  "title": "Tarikhona Fakhrona",
+  "start_year": 2015,
+  "end_year": null,
+  "external_ids": {
+    "wikidata": "Q117322054"
+  },
+  "last_updated": "2026-08-23",
+  "total_episodes": 28,
+  "genres": [
+    "autobiography",
+    "historical drama",
+    "historical television series"
+  ],
+  "is_adult": false,
+  "countries": [
+    "MA"
+  ]
+}

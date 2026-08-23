@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "id": "s_parneviks_2015",
+  "title": "Parneviks",
+  "start_year": 2015,
+  "end_year": null,
+  "external_ids": {
+    "wikidata": "Q19787831",
+    "imdb": "tt5083828",
+    "tmdb": 65898
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 2,
+  "total_episodes": 15,
+  "genres": [
+    "Reality-TV"
+  ],
+  "is_adult": false,
+  "countries": [
+    "SE"
+  ]
+}

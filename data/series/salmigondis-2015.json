@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "id": "s_salmigondis_2015",
+  "title": "Salmigondis",
+  "start_year": 2015,
+  "end_year": 2017,
+  "external_ids": {
+    "wikidata": "Q21428362",
+    "imdb": "tt5233084"
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 3,
+  "total_episodes": 195,
+  "genres": [
+    "Family"
+  ],
+  "is_adult": false,
+  "countries": [
+    "CA"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "id": "s_up_late_nw_2015",
+  "title": "Up Late nw",
+  "start_year": 2015,
+  "end_year": 2016,
+  "external_ids": {
+    "wikidata": "Q21203740"
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 1,
+  "total_episodes": 18,
+  "countries": [
+    "US"
+  ]
+}

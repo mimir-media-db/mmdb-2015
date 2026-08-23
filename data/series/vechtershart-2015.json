@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "s_vechtershart_2015",
+  "title": "Vechtershart",
+  "start_year": 2015,
+  "end_year": 2017,
+  "external_ids": {
+    "wikidata": "Q38555195",
+    "imdb": "tt5154952",
+    "tmdb": 71139
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 2,
+  "total_episodes": 18,
+  "genres": [
+    "Drama"
+  ],
+  "is_adult": false,
+  "countries": []
+}

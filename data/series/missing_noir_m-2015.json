@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "id": "s_missing_noir_m_2015",
+  "title": "Missing Noir M",
+  "start_year": 2015,
+  "end_year": 2015,
+  "external_ids": {
+    "wikidata": "Q19471906",
+    "imdb": "tt4602874",
+    "tmdb": 62449
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 1,
+  "total_episodes": 10,
+  "genres": [
+    "Action",
+    "Crime",
+    "Thriller"
+  ],
+  "is_adult": false,
+  "countries": [
+    "KR"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "id": "s_kampung_genit_2015",
+  "title": "Kampung Genit",
+  "start_year": 2015,
+  "end_year": 2015,
+  "external_ids": {
+    "wikidata": "Q19702926"
+  },
+  "last_updated": "2026-08-23",
+  "total_episodes": 6,
+  "countries": [
+    "ID"
+  ]
+}

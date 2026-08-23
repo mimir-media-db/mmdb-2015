@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "id": "s_spy_2015",
+  "title": "Spy",
+  "start_year": 2015,
+  "end_year": 2015,
+  "external_ids": {
+    "wikidata": "Q18575710",
+    "imdb": "tt4339300",
+    "tmdb": 61814
+  },
+  "last_updated": "2026-08-23",
+  "total_episodes": 16,
+  "genres": [
+    "Action",
+    "Romance",
+    "Thriller"
+  ],
+  "is_adult": false,
+  "countries": [
+    "KR"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "id": "s_love_yunge_from_the_desert_2015",
+  "title": "Love Yunge from the Desert",
+  "start_year": 2015,
+  "end_year": 2015,
+  "external_ids": {
+    "wikidata": "Q15907423",
+    "imdb": "tt7515326",
+    "tmdb": 64048
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 1,
+  "total_episodes": 45,
+  "genres": [
+    "History",
+    "Romance"
+  ],
+  "is_adult": false,
+  "countries": [
+    "CN"
+  ]
+}

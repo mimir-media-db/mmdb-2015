@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "id": "s_casual_2015",
+  "title": "Casual",
+  "start_year": 2015,
+  "end_year": 2018,
+  "external_ids": {
+    "wikidata": "Q20992346",
+    "imdb": "tt4577466",
+    "tmdb": 64043
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 4,
+  "total_episodes": 44,
+  "genres": [
+    "Comedy",
+    "Drama"
+  ],
+  "is_adult": false,
+  "countries": [
+    "US"
+  ]
+}

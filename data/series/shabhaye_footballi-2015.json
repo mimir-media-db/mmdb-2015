@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "id": "s_shabhaye_footballi_2015",
+  "title": "Shabhaye Footballi",
+  "start_year": 2015,
+  "end_year": null,
+  "external_ids": {
+    "wikidata": "Q70451686"
+  },
+  "last_updated": "2026-08-23",
+  "countries": [
+    "IR"
+  ]
+}

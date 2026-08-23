@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "id": "s_love_weaves_through_a_millennium_2015",
+  "title": "Love Weaves Through a Millennium",
+  "start_year": 2015,
+  "end_year": 2015,
+  "external_ids": {
+    "wikidata": "Q18657582",
+    "imdb": "tt6227296",
+    "tmdb": 62693
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 1,
+  "total_episodes": 24,
+  "genres": [
+    "Fantasy",
+    "Romance"
+  ],
+  "is_adult": false,
+  "countries": [
+    "CN"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "id": "s_atelier_2015",
+  "title": "Atelier",
+  "start_year": 2015,
+  "end_year": 2015,
+  "external_ids": {
+    "wikidata": "Q21692491",
+    "imdb": "tt4790548",
+    "tmdb": 65584
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 1,
+  "total_episodes": 13,
+  "genres": [
+    "Comedy",
+    "Drama"
+  ],
+  "is_adult": false,
+  "countries": [
+    "JP"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "id": "s_american_odyssey_2015",
+  "title": "American Odyssey",
+  "start_year": 2015,
+  "end_year": 2015,
+  "external_ids": {
+    "wikidata": "Q17266733",
+    "imdb": "tt3551796",
+    "tmdb": 61702
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 1,
+  "total_episodes": 13,
+  "genres": [
+    "Action",
+    "Drama",
+    "Thriller"
+  ],
+  "is_adult": false,
+  "countries": [
+    "US"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "id": "s_spotlight_2015",
+  "title": "Spotlight",
+  "start_year": 2015,
+  "end_year": 2015,
+  "external_ids": {
+    "wikidata": "Q43405998",
+    "imdb": "tt4725774"
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 2,
+  "total_episodes": 62,
+  "genres": [
+    "Comedy",
+    "Drama",
+    "Music"
+  ],
+  "is_adult": false,
+  "countries": []
+}

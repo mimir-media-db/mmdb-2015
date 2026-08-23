@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "id": "s_dulce_amor_2015",
+  "title": "Dulce amor",
+  "start_year": 2015,
+  "end_year": 2016,
+  "external_ids": {
+    "wikidata": "Q18352771",
+    "imdb": "tt4486954"
+  },
+  "last_updated": "2026-08-23",
+  "total_episodes": 124,
+  "genres": [
+    "Drama",
+    "Romance"
+  ],
+  "is_adult": false,
+  "countries": [
+    "CO"
+  ]
+}

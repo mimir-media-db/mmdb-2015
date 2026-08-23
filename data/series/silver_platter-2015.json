@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "id": "s_silver_platter_2015",
+  "title": "The Silver Platter",
+  "start_year": 2015,
+  "end_year": 2015,
+  "external_ids": {
+    "wikidata": "Q25490933",
+    "imdb": "tt5154080",
+    "tmdb": 111561
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 1,
+  "total_episodes": 3,
+  "genres": [
+    "Documentary",
+    "News"
+  ],
+  "is_adult": false,
+  "countries": [
+    "IL"
+  ]
+}

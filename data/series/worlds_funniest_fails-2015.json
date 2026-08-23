@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "id": "s_worlds_funniest_fails_2015",
+  "title": "World's Funniest Fails",
+  "start_year": 2015,
+  "end_year": 2015,
+  "external_ids": {
+    "wikidata": "Q19264077"
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 2,
+  "total_episodes": 18,
+  "countries": [
+    "US"
+  ]
+}

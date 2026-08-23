@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "s_lion_mums_2015",
+  "title": "Lion Mums",
+  "start_year": 2015,
+  "end_year": null,
+  "external_ids": {
+    "wikidata": "Q39074875",
+    "imdb": "tt7371580"
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 4,
+  "genres": [
+    "Family"
+  ],
+  "is_adult": false,
+  "countries": [
+    "SG"
+  ]
+}

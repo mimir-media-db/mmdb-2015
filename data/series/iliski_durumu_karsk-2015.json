@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "id": "s_iliski_durumu_karsk_2015",
+  "title": "İlişki Durumu: Karışık",
+  "start_year": 2015,
+  "end_year": 2016,
+  "external_ids": {
+    "wikidata": "Q21528371",
+    "imdb": "tt4875520",
+    "tmdb": 87504
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 1,
+  "total_episodes": 40,
+  "genres": [
+    "Comedy",
+    "Drama",
+    "Romance"
+  ],
+  "is_adult": false,
+  "countries": [
+    "TR"
+  ]
+}

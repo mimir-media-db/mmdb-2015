@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "id": "s_stone_cage_2015",
+  "title": "Stone Cage",
+  "start_year": 2015,
+  "end_year": 2017,
+  "external_ids": {
+    "wikidata": "Q21778064",
+    "imdb": "tt5706918"
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 4,
+  "total_episodes": 96,
+  "genres": [
+    "Comedy"
+  ],
+  "is_adult": false,
+  "countries": [
+    "AM"
+  ]
+}

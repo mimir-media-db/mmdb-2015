@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "id": "s_tutto_puo_succedere_2015",
+  "title": "Tutto può succedere",
+  "start_year": 2015,
+  "end_year": 2018,
+  "external_ids": {
+    "wikidata": "Q25409296",
+    "imdb": "tt4887620",
+    "tmdb": 82386
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 3,
+  "total_episodes": 42,
+  "genres": [
+    "Comedy"
+  ],
+  "is_adult": false,
+  "countries": [
+    "IT"
+  ]
+}

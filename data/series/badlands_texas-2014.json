@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "id": "s_badlands_texas_2014",
+  "title": "Badlands, Texas",
+  "start_year": 2014,
+  "end_year": 2015,
+  "external_ids": {
+    "wikidata": "Q52518491",
+    "imdb": "tt5241158",
+    "tmdb": 64847
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 1,
+  "total_episodes": 8,
+  "genres": [
+    "Crime",
+    "Reality-TV"
+  ],
+  "is_adult": false,
+  "countries": [
+    "US"
+  ]
+}

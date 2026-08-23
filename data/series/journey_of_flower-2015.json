@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "id": "s_journey_of_flower_2015",
+  "title": "The Journey of Flower",
+  "start_year": 2015,
+  "end_year": 2015,
+  "external_ids": {
+    "wikidata": "Q17028804",
+    "imdb": "tt5033322",
+    "tmdb": 63011
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 1,
+  "total_episodes": 58,
+  "genres": [
+    "Drama",
+    "Fantasy",
+    "Romance"
+  ],
+  "is_adult": false,
+  "countries": [
+    "CN"
+  ]
+}

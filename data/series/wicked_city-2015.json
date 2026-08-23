@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "id": "s_wicked_city_2015",
+  "title": "Wicked City",
+  "start_year": 2015,
+  "end_year": 2015,
+  "external_ids": {
+    "wikidata": "Q19866689",
+    "imdb": "tt4428124",
+    "tmdb": 62927
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 1,
+  "total_episodes": 8,
+  "genres": [
+    "Crime",
+    "Drama"
+  ],
+  "is_adult": false,
+  "countries": [
+    "US"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "id": "s_lost_tomb_2015",
+  "title": "The Lost Tomb",
+  "start_year": 2015,
+  "end_year": null,
+  "external_ids": {
+    "wikidata": "Q18109823",
+    "imdb": "tt4219438",
+    "tmdb": 64592
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 8,
+  "total_episodes": 10,
+  "genres": [
+    "Adventure",
+    "Fantasy"
+  ],
+  "is_adult": false,
+  "countries": [
+    "CN"
+  ]
+}

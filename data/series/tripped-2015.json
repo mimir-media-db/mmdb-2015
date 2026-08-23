@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "id": "s_tripped_2015",
+  "title": "Tripped",
+  "start_year": 2015,
+  "end_year": null,
+  "external_ids": {
+    "wikidata": "Q109780069",
+    "imdb": "tt4699514",
+    "tmdb": 64563
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 1,
+  "total_episodes": 4,
+  "genres": [
+    "Comedy",
+    "Sci-Fi"
+  ],
+  "is_adult": false,
+  "countries": [
+    "GB"
+  ]
+}

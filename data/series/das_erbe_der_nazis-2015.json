@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "id": "s_das_erbe_der_nazis_2015",
+  "title": "Das Erbe der Nazis",
+  "start_year": 2015,
+  "end_year": 2016,
+  "external_ids": {
+    "wikidata": "Q58217205",
+    "imdb": "tt6968292",
+    "tmdb": 86105
+  },
+  "last_updated": "2026-08-23",
+  "total_episodes": 5,
+  "genres": [
+    "Documentary"
+  ],
+  "is_adult": false,
+  "countries": [
+    "DE"
+  ]
+}

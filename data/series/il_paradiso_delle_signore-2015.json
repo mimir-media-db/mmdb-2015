@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "id": "s_il_paradiso_delle_signore_2015",
+  "title": "Il paradiso delle signore",
+  "start_year": 2015,
+  "end_year": null,
+  "external_ids": {
+    "wikidata": "Q22317181",
+    "imdb": "tt5263880",
+    "tmdb": 73362
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 10,
+  "total_episodes": 1354,
+  "genres": [
+    "Drama",
+    "Romance"
+  ],
+  "is_adult": false,
+  "countries": [
+    "IT"
+  ]
+}

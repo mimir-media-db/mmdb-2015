@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "id": "s_ray_darcy_show_2015",
+  "title": "The Ray D'Arcy Show",
+  "start_year": 2015,
+  "end_year": null,
+  "external_ids": {
+    "wikidata": "Q21014361",
+    "imdb": "tt5259662",
+    "tmdb": 97346
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 4,
+  "total_episodes": 83,
+  "genres": [
+    "Talk-Show"
+  ],
+  "is_adult": false,
+  "countries": [
+    "IE"
+  ]
+}

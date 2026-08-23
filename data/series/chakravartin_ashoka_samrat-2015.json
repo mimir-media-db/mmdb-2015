@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "id": "s_chakravartin_ashoka_samrat_2015",
+  "title": "Chakravartin Ashoka Samrat",
+  "start_year": 2015,
+  "end_year": 2016,
+  "external_ids": {
+    "wikidata": "Q18209477",
+    "imdb": "tt4505268",
+    "tmdb": 99887
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 1,
+  "total_episodes": 440,
+  "genres": [
+    "Biography",
+    "Drama",
+    "History"
+  ],
+  "is_adult": false,
+  "countries": [
+    "IN"
+  ]
+}

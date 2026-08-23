@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "id": "s_deutschland_83_2015",
+  "title": "Deutschland 83",
+  "start_year": 2015,
+  "end_year": 2015,
+  "external_ids": {
+    "wikidata": "Q19278140",
+    "imdb": "tt4445154",
+    "tmdb": 62681
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 1,
+  "total_episodes": 8,
+  "genres": [
+    "Drama",
+    "Romance",
+    "Thriller"
+  ],
+  "is_adult": false,
+  "countries": [
+    "DE"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "s_wonderful_neighbors_2015",
+  "title": "Wonderful Neighbors",
+  "start_year": 2015,
+  "end_year": 2015,
+  "external_ids": {
+    "wikidata": "Q18648674",
+    "tmdb": 94588
+  },
+  "last_updated": "2026-08-23",
+  "total_episodes": 119,
+  "genres": [
+    "melodrama"
+  ],
+  "is_adult": false,
+  "countries": [
+    "KR"
+  ]
+}

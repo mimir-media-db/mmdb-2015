@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "id": "s_cheer_up_2015",
+  "title": "Cheer Up!",
+  "start_year": 2015,
+  "end_year": 2015,
+  "external_ids": {
+    "wikidata": "Q20947436",
+    "imdb": "tt5094306",
+    "tmdb": 63990
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 1,
+  "total_episodes": 12,
+  "genres": [
+    "Comedy",
+    "Drama",
+    "Romance"
+  ],
+  "is_adult": false,
+  "countries": [
+    "KR"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "id": "s_ballers_2015",
+  "title": "Ballers",
+  "start_year": 2015,
+  "end_year": 2019,
+  "external_ids": {
+    "wikidata": "Q4851619",
+    "imdb": "tt2891574",
+    "tmdb": 62704
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 5,
+  "total_episodes": 47,
+  "genres": [
+    "Comedy",
+    "Drama",
+    "Sport"
+  ],
+  "is_adult": false,
+  "countries": [
+    "US"
+  ]
+}

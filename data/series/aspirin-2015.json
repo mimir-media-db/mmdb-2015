@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "id": "s_aspirin_2015",
+  "title": "Aspirin",
+  "start_year": 2015,
+  "end_year": null,
+  "external_ids": {
+    "wikidata": "Q20987744",
+    "imdb": "tt4806982",
+    "tmdb": 101495
+  },
+  "last_updated": "2026-08-23",
+  "total_episodes": 17,
+  "genres": [
+    "Drama",
+    "Mystery"
+  ],
+  "is_adult": false,
+  "countries": [
+    "IR"
+  ]
+}

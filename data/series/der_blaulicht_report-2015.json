@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "s_der_blaulicht_report_2015",
+  "title": "Der Blaulicht Report",
+  "start_year": 2015,
+  "end_year": null,
+  "external_ids": {
+    "wikidata": "Q23775117"
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 1,
+  "total_episodes": 150,
+  "genres": [
+    "scripted reality"
+  ],
+  "is_adult": false,
+  "countries": []
+}

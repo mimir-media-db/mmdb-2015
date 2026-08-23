@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "id": "s_zoom_the_white_dolphin_2015",
+  "title": "Zoom the White Dolphin",
+  "start_year": 2015,
+  "end_year": null,
+  "external_ids": {
+    "wikidata": "Q115615340",
+    "imdb": "tt8870788",
+    "tmdb": 82065
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 2,
+  "total_episodes": 104,
+  "genres": [
+    "Animation"
+  ],
+  "is_adult": false,
+  "countries": [
+    "DE",
+    "FR"
+  ]
+}

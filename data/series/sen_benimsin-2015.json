@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "id": "s_sen_benimsin_2015",
+  "title": "Sen Benimsin",
+  "start_year": 2015,
+  "end_year": 2015,
+  "external_ids": {
+    "wikidata": "Q21526941",
+    "imdb": "tt4901210",
+    "tmdb": 220264
+  },
+  "last_updated": "2026-08-23",
+  "total_episodes": 13,
+  "genres": [
+    "Drama",
+    "Romance"
+  ],
+  "is_adult": false,
+  "countries": [
+    "TR"
+  ]
+}

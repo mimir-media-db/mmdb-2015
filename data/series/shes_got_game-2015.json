@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "s_shes_got_game_2015",
+  "title": "She's Got Game",
+  "start_year": 2015,
+  "end_year": 2015,
+  "external_ids": {
+    "wikidata": "Q21189757"
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 1,
+  "total_episodes": 8,
+  "genres": [
+    "reality television"
+  ],
+  "is_adult": false,
+  "countries": [
+    "US"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "id": "s_queen_of_miami_2015",
+  "title": "The Queen of Miami",
+  "start_year": 2015,
+  "end_year": 2015,
+  "external_ids": {
+    "wikidata": "Q17047799",
+    "imdb": "tt3975034",
+    "tmdb": 98814
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 1,
+  "total_episodes": 71,
+  "genres": [
+    "Action",
+    "Crime",
+    "Drama"
+  ],
+  "is_adult": false,
+  "countries": [
+    "CL",
+    "US"
+  ]
+}

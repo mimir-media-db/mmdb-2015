@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "id": "s_second_love_2015",
+  "title": "Second Love",
+  "start_year": 2015,
+  "end_year": 2015,
+  "external_ids": {
+    "wikidata": "Q18980450",
+    "imdb": "tt4239728",
+    "tmdb": 69421
+  },
+  "last_updated": "2026-08-23",
+  "total_episodes": 7,
+  "genres": [
+    "Drama"
+  ],
+  "is_adult": false,
+  "countries": [
+    "JP"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "id": "s_safeword_2015",
+  "title": "Safeword",
+  "start_year": 2015,
+  "end_year": 2016,
+  "external_ids": {
+    "wikidata": "Q20735608",
+    "imdb": "tt5784110"
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 2,
+  "total_episodes": 7,
+  "genres": [
+    "Game-Show"
+  ],
+  "is_adult": false,
+  "countries": [
+    "GB"
+  ]
+}

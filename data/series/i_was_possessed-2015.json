@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "id": "s_i_was_possessed_2015",
+  "title": "I Was Possessed",
+  "start_year": 2015,
+  "end_year": null,
+  "external_ids": {
+    "wikidata": "Q21065515",
+    "imdb": "tt4667594",
+    "tmdb": 67864
+  },
+  "last_updated": "2026-08-23",
+  "genres": [
+    "Documentary",
+    "Drama",
+    "Horror"
+  ],
+  "is_adult": false,
+  "countries": [
+    "US"
+  ]
+}

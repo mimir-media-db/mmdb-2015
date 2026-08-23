@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "id": "s_if_katie_hopkins_ruled_the_world_2015",
+  "title": "If Katie Hopkins Ruled the World",
+  "start_year": 2015,
+  "end_year": 2015,
+  "external_ids": {
+    "wikidata": "Q20856933",
+    "imdb": "tt4923048"
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 1,
+  "total_episodes": 7,
+  "genres": [
+    "Talk-Show"
+  ],
+  "is_adult": false,
+  "countries": [
+    "GB"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "s_hungarys_got_talent_2015",
+  "title": "Hungary's Got Talent",
+  "start_year": 2015,
+  "end_year": null,
+  "external_ids": {
+    "wikidata": "Q23901182"
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 1,
+  "total_episodes": 11,
+  "genres": [
+    "talent show"
+  ],
+  "is_adult": false,
+  "countries": [
+    "HU"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "id": "s_i_am_jazz_2015",
+  "title": "I Am Jazz",
+  "start_year": 2015,
+  "end_year": null,
+  "external_ids": {
+    "wikidata": "Q20708876",
+    "imdb": "tt4523638",
+    "tmdb": 65220
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 8,
+  "total_episodes": 73,
+  "genres": [
+    "Reality-TV"
+  ],
+  "is_adult": false,
+  "countries": [
+    "US"
+  ]
+}

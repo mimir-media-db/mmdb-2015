@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "id": "s_ultraman_x_2015",
+  "title": "Ultraman X",
+  "start_year": 2015,
+  "end_year": 2016,
+  "external_ids": {
+    "wikidata": "Q20010305",
+    "imdb": "tt4651924",
+    "tmdb": 66631
+  },
+  "last_updated": "2026-08-23",
+  "total_episodes": 22,
+  "genres": [
+    "Action",
+    "Adventure",
+    "Comedy"
+  ],
+  "is_adult": false,
+  "countries": [
+    "JP"
+  ]
+}

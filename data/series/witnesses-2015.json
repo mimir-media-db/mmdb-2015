@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "id": "s_witnesses_2015",
+  "title": "Witnesses",
+  "start_year": 2015,
+  "end_year": 2017,
+  "external_ids": {
+    "wikidata": "Q18414560",
+    "imdb": "tt4322508",
+    "tmdb": 62641
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 2,
+  "total_episodes": 14,
+  "genres": [
+    "Crime",
+    "Drama",
+    "Mystery"
+  ],
+  "is_adult": false,
+  "countries": [
+    "FR"
+  ]
+}

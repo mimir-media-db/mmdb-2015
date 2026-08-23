@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "id": "s_ang_probinsyano_2015",
+  "title": "Ang Probinsyano",
+  "start_year": 2015,
+  "end_year": 2022,
+  "external_ids": {
+    "wikidata": "Q20718324",
+    "imdb": "tt6155146",
+    "tmdb": 66515
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 9,
+  "total_episodes": 1696,
+  "genres": [
+    "Action",
+    "Comedy",
+    "Crime"
+  ],
+  "is_adult": false,
+  "countries": [
+    "PH"
+  ]
+}
