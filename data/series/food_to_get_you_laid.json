@@ -9,5 +9,8 @@
     "imdb": "tt4966002"
   },
   "last_updated": "2026-08-23",
-  "is_adult": false
+  "is_adult": false,
+  "countries": [
+    "US"
+  ]
 }

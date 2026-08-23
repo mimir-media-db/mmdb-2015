@@ -17,5 +17,12 @@
     "Documentary",
     "Music"
   ],
-  "is_adult": false
+  "is_adult": false,
+  "countries": [
+    "CH",
+    "DE",
+    "ET",
+    "GB",
+    "JM"
+  ]
 }

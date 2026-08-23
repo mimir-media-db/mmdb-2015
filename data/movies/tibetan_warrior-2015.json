@@ -17,5 +17,9 @@
     "History",
     "News"
   ],
-  "is_adult": false
+  "is_adult": false,
+  "countries": [
+    "CH",
+    "IN"
+  ]
 }

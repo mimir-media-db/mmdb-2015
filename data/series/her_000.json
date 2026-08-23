@@ -8,6 +8,9 @@
     "wikidata": "Q19939145",
     "tmdb": 90348
   },
-  "last_updated": "2026-08-17",
-  "total_episodes": 8
+  "last_updated": "2026-08-23",
+  "total_episodes": 8,
+  "countries": [
+    "KR"
+  ]
 }

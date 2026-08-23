@@ -8,6 +8,9 @@
     "wikidata": "Q21190765",
     "tmdb": 123700
   },
-  "last_updated": "2026-08-17",
-  "total_episodes": 120
+  "last_updated": "2026-08-23",
+  "total_episodes": 120,
+  "countries": [
+    "SG"
+  ]
 }

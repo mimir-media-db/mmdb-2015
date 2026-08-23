@@ -17,5 +17,15 @@
     "Documentary",
     "History"
   ],
-  "is_adult": false
+  "is_adult": false,
+  "countries": [
+    "AU",
+    "BE",
+    "CA",
+    "GB",
+    "JP",
+    "NZ",
+    "RO",
+    "US"
+  ]
 }
