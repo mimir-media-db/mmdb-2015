@@ -15,5 +15,15 @@
   "genres": [
     "Documentary"
   ],
-  "is_adult": false
+  "is_adult": false,
+  "countries": [
+    "BE",
+    "CN",
+    "GB",
+    "HK",
+    "IN",
+    "JP",
+    "TW",
+    "US"
+  ]
 }

@@ -17,5 +17,12 @@
     "Family",
     "Sport"
   ],
-  "is_adult": false
+  "is_adult": false,
+  "countries": [
+    "CN",
+    "DE",
+    "GB",
+    "PK",
+    "PL"
+  ]
 }

@@ -17,5 +17,15 @@
     "Drama",
     "Short"
   ],
-  "is_adult": false
+  "is_adult": false,
+  "countries": [
+    "AR",
+    "BR",
+    "CO",
+    "MX",
+    "PE",
+    "SV",
+    "US",
+    "UY"
+  ]
 }

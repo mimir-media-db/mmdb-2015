@@ -16,5 +16,10 @@
     "Documentary",
     "Musical"
   ],
-  "is_adult": false
+  "is_adult": false,
+  "countries": [
+    "AR",
+    "DE",
+    "IT"
+  ]
 }

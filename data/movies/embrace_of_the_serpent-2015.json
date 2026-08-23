@@ -17,5 +17,11 @@
     "Biography",
     "Drama"
   ],
-  "is_adult": false
+  "is_adult": false,
+  "countries": [
+    "AR",
+    "CO",
+    "MX",
+    "VE"
+  ]
 }

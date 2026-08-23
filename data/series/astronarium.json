@@ -13,5 +13,8 @@
     "popular science",
     "documentary television program"
   ],
-  "is_adult": false
+  "is_adult": false,
+  "countries": [
+    "PL"
+  ]
 }

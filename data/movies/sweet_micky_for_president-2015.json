@@ -17,5 +17,10 @@
     "Music",
     "News"
   ],
-  "is_adult": false
+  "is_adult": false,
+  "countries": [
+    "CA",
+    "HT",
+    "US"
+  ]
 }

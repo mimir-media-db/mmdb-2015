@@ -17,5 +17,20 @@
     "Documentary",
     "Family"
   ],
-  "is_adult": false
+  "is_adult": false,
+  "countries": [
+    "CA",
+    "DK",
+    "FI",
+    "GB",
+    "KE",
+    "KZ",
+    "MX",
+    "NP",
+    "PT",
+    "RU",
+    "SE",
+    "US",
+    "ZA"
+  ]
 }

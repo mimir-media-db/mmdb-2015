@@ -16,5 +16,11 @@
     "Action",
     "Drama"
   ],
-  "is_adult": false
+  "is_adult": false,
+  "countries": [
+    "CZ",
+    "GB",
+    "KR",
+    "US"
+  ]
 }

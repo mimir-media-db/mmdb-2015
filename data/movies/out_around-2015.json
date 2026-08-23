@@ -15,5 +15,11 @@
     "Adventure",
     "Documentary"
   ],
-  "is_adult": false
+  "is_adult": false,
+  "countries": [
+    "AR",
+    "AU",
+    "IN",
+    "US"
+  ]
 }
