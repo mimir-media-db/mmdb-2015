@@ -8,7 +8,13 @@
     "wikidata": "Q88872064",
     "imdb": "tt4678992"
   },
-  "last_updated": "2026-08-17",
+  "last_updated": "2026-08-23",
   "release_date": "2015-01-01",
-  "runtime_minutes": 102
+  "runtime_minutes": 102,
+  "genres": [
+    "Adventure",
+    "Biography",
+    "Documentary"
+  ],
+  "is_adult": false
 }

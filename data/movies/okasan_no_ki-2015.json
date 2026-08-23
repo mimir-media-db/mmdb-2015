@@ -9,7 +9,12 @@
     "imdb": "tt4417518",
     "tmdb": 738817
   },
-  "last_updated": "2026-08-17",
+  "last_updated": "2026-08-23",
   "release_date": "2015-06-06",
-  "runtime_minutes": 115
+  "runtime_minutes": 115,
+  "genres": [
+    "Drama",
+    "War"
+  ],
+  "is_adult": false
 }

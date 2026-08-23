@@ -9,7 +9,13 @@
     "imdb": "tt5033000",
     "tmdb": 1684122
   },
-  "last_updated": "2026-08-17",
+  "last_updated": "2026-08-23",
   "release_date": "2015-01-01",
-  "runtime_minutes": 63
+  "runtime_minutes": 63,
+  "genres": [
+    "Action",
+    "Adventure",
+    "Comedy"
+  ],
+  "is_adult": false
 }

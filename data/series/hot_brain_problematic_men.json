@@ -7,7 +7,11 @@
   "external_ids": {
     "wikidata": "Q19483688"
   },
-  "last_updated": "2026-08-17",
+  "last_updated": "2026-08-23",
   "total_seasons": 3,
-  "total_episodes": 224
+  "total_episodes": 224,
+  "genres": [
+    "variety show"
+  ],
+  "is_adult": false
 }

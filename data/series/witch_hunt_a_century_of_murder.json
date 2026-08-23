@@ -9,6 +9,11 @@
     "imdb": "tt5113032",
     "tmdb": 85934
   },
-  "last_updated": "2026-08-17",
-  "total_episodes": 2
+  "last_updated": "2026-08-23",
+  "total_episodes": 2,
+  "genres": [
+    "Crime",
+    "History"
+  ],
+  "is_adult": false
 }

@@ -8,7 +8,11 @@
     "wikidata": "Q25469013",
     "tmdb": 453756
   },
-  "last_updated": "2026-08-17",
+  "last_updated": "2026-08-23",
   "release_date": "2015-08-13",
-  "runtime_minutes": 88
+  "runtime_minutes": 88,
+  "genres": [
+    "Horror"
+  ],
+  "is_adult": false
 }

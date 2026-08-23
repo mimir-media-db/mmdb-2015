@@ -7,7 +7,11 @@
   "external_ids": {
     "wikidata": "Q22911286"
   },
-  "last_updated": "2026-08-17",
+  "last_updated": "2026-08-23",
   "release_date": "2015-03-24",
-  "runtime_minutes": 5201
+  "runtime_minutes": 5201,
+  "genres": [
+    "Documentary"
+  ],
+  "is_adult": false
 }

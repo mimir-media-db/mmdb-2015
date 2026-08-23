@@ -9,6 +9,7 @@
     "imdb": "tt4522112",
     "tmdb": 411189
   },
-  "last_updated": "2026-08-17",
-  "release_date": "2015-02-27"
+  "last_updated": "2026-08-23",
+  "release_date": "2015-02-27",
+  "is_adult": false
 }

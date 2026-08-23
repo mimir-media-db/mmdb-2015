@@ -8,5 +8,10 @@
     "wikidata": "Q18336737",
     "tmdb": 106685
   },
-  "last_updated": "2026-08-17"
+  "last_updated": "2026-08-23",
+  "genres": [
+    "Spy",
+    "drama television series"
+  ],
+  "is_adult": false
 }

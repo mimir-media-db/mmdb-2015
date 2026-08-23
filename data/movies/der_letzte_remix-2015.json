@@ -9,7 +9,12 @@
     "imdb": "tt3737164",
     "tmdb": 633532
   },
-  "last_updated": "2026-08-17",
+  "last_updated": "2026-08-23",
   "release_date": "2015-11-14",
-  "runtime_minutes": 84
+  "runtime_minutes": 84,
+  "genres": [
+    "Documentary",
+    "Music"
+  ],
+  "is_adult": false
 }

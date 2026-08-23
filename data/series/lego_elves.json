@@ -9,5 +9,11 @@
     "imdb": "tt5586974",
     "tmdb": 70059
   },
-  "last_updated": "2026-08-17"
+  "last_updated": "2026-08-23",
+  "genres": [
+    "Adventure",
+    "Animation",
+    "Fantasy"
+  ],
+  "is_adult": false
 }

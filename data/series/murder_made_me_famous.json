@@ -9,5 +9,11 @@
     "imdb": "tt4833364",
     "tmdb": 71549
   },
-  "last_updated": "2026-08-17"
+  "last_updated": "2026-08-23",
+  "genres": [
+    "Biography",
+    "Crime",
+    "Documentary"
+  ],
+  "is_adult": false
 }

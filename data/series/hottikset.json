@@ -8,7 +8,8 @@
     "wikidata": "Q20916675",
     "imdb": "tt5009578"
   },
-  "last_updated": "2026-08-17",
+  "last_updated": "2026-08-23",
   "total_seasons": 2,
-  "total_episodes": 24
+  "total_episodes": 24,
+  "is_adult": false
 }

@@ -9,7 +9,12 @@
     "imdb": "tt0938780",
     "tmdb": 267523
   },
-  "last_updated": "2026-08-17",
+  "last_updated": "2026-08-23",
   "release_date": "2015-04-22",
-  "runtime_minutes": 15
+  "runtime_minutes": 15,
+  "genres": [
+    "Animation",
+    "Short"
+  ],
+  "is_adult": false
 }

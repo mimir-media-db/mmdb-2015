@@ -9,7 +9,12 @@
     "imdb": "tt3431798",
     "tmdb": 324184
   },
-  "last_updated": "2026-08-17",
+  "last_updated": "2026-08-23",
   "release_date": "2015-02-21",
-  "runtime_minutes": 93
+  "runtime_minutes": 93,
+  "genres": [
+    "Documentary",
+    "History"
+  ],
+  "is_adult": false
 }

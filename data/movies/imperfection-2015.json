@@ -8,6 +8,11 @@
     "wikidata": "Q28871410",
     "imdb": "tt4871436"
   },
-  "last_updated": "2026-08-17",
-  "release_date": "2015-09-29"
+  "last_updated": "2026-08-23",
+  "release_date": "2015-09-29",
+  "genres": [
+    "Drama",
+    "Thriller"
+  ],
+  "is_adult": false
 }

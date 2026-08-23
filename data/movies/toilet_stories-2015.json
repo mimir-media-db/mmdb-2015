@@ -9,6 +9,10 @@
     "imdb": "tt3400286",
     "tmdb": 353866
   },
-  "last_updated": "2026-08-17",
-  "release_date": "2015-08-13"
+  "last_updated": "2026-08-23",
+  "release_date": "2015-08-13",
+  "genres": [
+    "Comedy"
+  ],
+  "is_adult": false
 }

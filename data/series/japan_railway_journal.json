@@ -9,5 +9,9 @@
     "imdb": "tt4654762",
     "tmdb": 77594
   },
-  "last_updated": "2026-08-17"
+  "last_updated": "2026-08-23",
+  "genres": [
+    "Documentary"
+  ],
+  "is_adult": false
 }

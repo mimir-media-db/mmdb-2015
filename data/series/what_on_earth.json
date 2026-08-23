@@ -9,6 +9,10 @@
     "imdb": "tt4543056",
     "tmdb": 70189
   },
-  "last_updated": "2026-08-17",
-  "total_episodes": 59
+  "last_updated": "2026-08-23",
+  "total_episodes": 59,
+  "genres": [
+    "Documentary"
+  ],
+  "is_adult": false
 }

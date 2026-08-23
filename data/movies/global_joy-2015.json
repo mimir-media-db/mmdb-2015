@@ -8,7 +8,11 @@
     "wikidata": "Q53647197",
     "imdb": "tt4715062"
   },
-  "last_updated": "2026-08-17",
+  "last_updated": "2026-08-23",
   "release_date": "2015-05-10",
-  "runtime_minutes": 86
+  "runtime_minutes": 86,
+  "genres": [
+    "Documentary"
+  ],
+  "is_adult": false
 }

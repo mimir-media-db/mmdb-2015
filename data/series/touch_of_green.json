@@ -9,6 +9,11 @@
     "imdb": "tt5231950",
     "tmdb": 70432
   },
-  "last_updated": "2026-08-17",
-  "total_episodes": 31
+  "last_updated": "2026-08-23",
+  "total_episodes": 31,
+  "genres": [
+    "Drama",
+    "War"
+  ],
+  "is_adult": false
 }

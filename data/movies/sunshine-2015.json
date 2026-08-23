@@ -8,6 +8,11 @@
     "wikidata": "Q21058528",
     "tmdb": 347696
   },
-  "last_updated": "2026-08-17",
-  "release_date": "2015-11-26"
+  "last_updated": "2026-08-23",
+  "release_date": "2015-11-26",
+  "genres": [
+    "Drama",
+    "Spy"
+  ],
+  "is_adult": false
 }

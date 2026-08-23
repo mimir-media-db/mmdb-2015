@@ -9,7 +9,13 @@
     "imdb": "tt4050646",
     "tmdb": 326468
   },
-  "last_updated": "2026-08-17",
+  "last_updated": "2026-08-23",
   "release_date": "2015-03-12",
-  "runtime_minutes": 109
+  "runtime_minutes": 109,
+  "genres": [
+    "Drama",
+    "Family",
+    "History"
+  ],
+  "is_adult": false
 }

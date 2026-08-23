@@ -9,6 +9,11 @@
     "imdb": "tt4851476",
     "tmdb": 354359
   },
-  "last_updated": "2026-08-17",
-  "release_date": "2015-07-21"
+  "last_updated": "2026-08-23",
+  "release_date": "2015-07-21",
+  "genres": [
+    "Documentary",
+    "Horror"
+  ],
+  "is_adult": false
 }

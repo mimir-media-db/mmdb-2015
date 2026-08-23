@@ -9,7 +9,13 @@
     "imdb": "tt1920956",
     "tmdb": 127843
   },
-  "last_updated": "2026-08-17",
+  "last_updated": "2026-08-23",
   "release_date": "2015-06-23",
-  "runtime_minutes": 95
+  "runtime_minutes": 95,
+  "genres": [
+    "Action",
+    "Drama",
+    "Horror"
+  ],
+  "is_adult": false
 }

@@ -8,6 +8,10 @@
     "wikidata": "Q20916701",
     "imdb": "tt5026904"
   },
-  "last_updated": "2026-08-17",
-  "total_seasons": 1
+  "last_updated": "2026-08-23",
+  "total_seasons": 1,
+  "genres": [
+    "Reality-TV"
+  ],
+  "is_adult": false
 }

@@ -8,6 +8,12 @@
     "wikidata": "Q18389989",
     "imdb": "tt30575488"
   },
-  "last_updated": "2026-08-17",
-  "total_episodes": 158
+  "last_updated": "2026-08-23",
+  "total_episodes": 158,
+  "genres": [
+    "Action",
+    "Crime",
+    "Drama"
+  ],
+  "is_adult": false
 }

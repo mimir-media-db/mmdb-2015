@@ -7,5 +7,10 @@
   "external_ids": {
     "wikidata": "Q26964753"
   },
-  "last_updated": "2026-08-17"
+  "last_updated": "2026-08-23",
+  "genres": [
+    "news",
+    "talk show"
+  ],
+  "is_adult": false
 }

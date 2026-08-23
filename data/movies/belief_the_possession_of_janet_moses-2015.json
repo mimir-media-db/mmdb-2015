@@ -9,7 +9,13 @@
     "imdb": "tt4930242",
     "tmdb": 345718
   },
-  "last_updated": "2026-08-17",
+  "last_updated": "2026-08-23",
   "release_date": "2015-01-01",
-  "runtime_minutes": 89
+  "runtime_minutes": 89,
+  "genres": [
+    "Crime",
+    "Documentary",
+    "Drama"
+  ],
+  "is_adult": false
 }

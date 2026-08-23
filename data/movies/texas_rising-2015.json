@@ -8,7 +8,13 @@
     "wikidata": "Q18154882",
     "imdb": "tt3598496"
   },
-  "last_updated": "2026-08-17",
+  "last_updated": "2026-08-23",
   "release_date": "2015-01-01",
-  "runtime_minutes": 60
+  "runtime_minutes": 60,
+  "genres": [
+    "Drama",
+    "History",
+    "Western"
+  ],
+  "is_adult": false
 }
