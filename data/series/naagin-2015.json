@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "id": "s_naagin_2015",
+  "title": "Naagin",
+  "start_year": 2015,
+  "end_year": null,
+  "external_ids": {
+    "wikidata": "Q21065536",
+    "imdb": "tt5323298",
+    "tmdb": 76791
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 7,
+  "total_episodes": 504,
+  "genres": [
+    "Drama",
+    "Fantasy",
+    "Mystery"
+  ],
+  "is_adult": false,
+  "countries": [
+    "IN"
+  ]
+}

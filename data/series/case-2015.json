@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "id": "s_case_2015",
+  "title": "Case",
+  "start_year": 2015,
+  "end_year": null,
+  "external_ids": {
+    "wikidata": "Q29994891",
+    "imdb": "tt5038858",
+    "tmdb": 69871
+  },
+  "last_updated": "2026-08-23",
+  "genres": [
+    "Crime",
+    "Drama",
+    "Mystery"
+  ],
+  "is_adult": false,
+  "countries": [
+    "IS"
+  ]
+}

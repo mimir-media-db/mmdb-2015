@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "id": "s_witch_hunt_a_century_of_murder_2015",
+  "title": "Witch Hunt: A Century of Murder",
+  "start_year": 2015,
+  "end_year": 2015,
+  "external_ids": {
+    "wikidata": "Q57408332",
+    "imdb": "tt5113032",
+    "tmdb": 85934
+  },
+  "last_updated": "2026-08-23",
+  "total_episodes": 2,
+  "genres": [
+    "Crime",
+    "History"
+  ],
+  "is_adult": false,
+  "countries": [
+    "GB"
+  ]
+}

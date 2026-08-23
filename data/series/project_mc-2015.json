@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "id": "s_project_mc_2015",
+  "title": "Project Mc²",
+  "start_year": 2015,
+  "end_year": 2017,
+  "external_ids": {
+    "wikidata": "Q22946175",
+    "imdb": "tt4861760",
+    "tmdb": 63454
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 6,
+  "total_episodes": 26,
+  "genres": [
+    "Comedy",
+    "Drama",
+    "Family"
+  ],
+  "is_adult": false,
+  "countries": [
+    "US"
+  ]
+}

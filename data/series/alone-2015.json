@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "id": "s_alone_2015",
+  "title": "Alone",
+  "start_year": 2015,
+  "end_year": null,
+  "external_ids": {
+    "wikidata": "Q25351803",
+    "imdb": "tt4803766",
+    "tmdb": 63726
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 12,
+  "total_episodes": 133,
+  "genres": [
+    "Documentary",
+    "Game-Show",
+    "Reality-TV"
+  ],
+  "is_adult": false,
+  "countries": [
+    "US"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "id": "s_father_dearest_2015",
+  "title": "Father Dearest",
+  "start_year": 2015,
+  "end_year": 2017,
+  "external_ids": {
+    "wikidata": "Q21524172",
+    "imdb": "tt5301950",
+    "tmdb": 66499
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 2,
+  "total_episodes": 66,
+  "genres": [
+    "Comedy"
+  ],
+  "is_adult": false,
+  "countries": [
+    "TR"
+  ]
+}

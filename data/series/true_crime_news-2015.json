@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "id": "s_true_crime_news_2015",
+  "title": "True Crime News",
+  "start_year": 2015,
+  "end_year": null,
+  "external_ids": {
+    "wikidata": "Q20992353",
+    "imdb": "tt4662568",
+    "tmdb": 75149
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 1,
+  "total_episodes": 580,
+  "genres": [
+    "Crime",
+    "Mystery",
+    "News"
+  ],
+  "is_adult": false,
+  "countries": [
+    "US"
+  ]
+}

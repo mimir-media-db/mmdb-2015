@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "id": "s_pristav_2015",
+  "title": "Přístav",
+  "start_year": 2015,
+  "end_year": null,
+  "external_ids": {
+    "wikidata": "Q20851345",
+    "imdb": "tt4974218",
+    "tmdb": 77587
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 4,
+  "total_episodes": 106,
+  "genres": [
+    "Comedy",
+    "Family"
+  ],
+  "is_adult": false,
+  "countries": [
+    "CZ"
+  ]
+}

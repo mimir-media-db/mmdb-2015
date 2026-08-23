@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "id": "s_returned_2015",
+  "title": "The Returned",
+  "start_year": 2015,
+  "end_year": 2015,
+  "external_ids": {
+    "wikidata": "Q17299853",
+    "imdb": "tt3230780",
+    "tmdb": 62142
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 1,
+  "total_episodes": 10,
+  "genres": [
+    "Drama",
+    "Fantasy",
+    "Horror"
+  ],
+  "is_adult": false,
+  "countries": [
+    "US"
+  ]
+}

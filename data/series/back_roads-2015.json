@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "s_back_roads_2015",
+  "title": "Back Roads",
+  "start_year": 2015,
+  "end_year": null,
+  "external_ids": {
+    "wikidata": "Q21775843"
+  },
+  "last_updated": "2026-08-23",
+  "genres": [
+    "factual television program"
+  ],
+  "is_adult": false,
+  "countries": [
+    "AU"
+  ]
+}

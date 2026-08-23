@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "id": "s_public_morals_2015",
+  "title": "Public Morals",
+  "start_year": 2015,
+  "end_year": 2015,
+  "external_ids": {
+    "wikidata": "Q19868206",
+    "imdb": "tt3597854",
+    "tmdb": 63464
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 1,
+  "total_episodes": 10,
+  "genres": [
+    "Crime",
+    "Drama"
+  ],
+  "is_adult": false,
+  "countries": [
+    "US"
+  ]
+}

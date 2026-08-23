@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "id": "s_moms_house_2015",
+  "title": "Mom's House",
+  "start_year": 2015,
+  "end_year": 2009,
+  "external_ids": {
+    "wikidata": "Q10943870",
+    "tmdb": 108814
+  },
+  "last_updated": "2026-08-23",
+  "total_episodes": 415,
+  "countries": [
+    "TW"
+  ]
+}

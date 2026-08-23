@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "id": "s_south_of_hell_2015",
+  "title": "South of Hell",
+  "start_year": 2015,
+  "end_year": 2015,
+  "external_ids": {
+    "wikidata": "Q21522108",
+    "imdb": "tt4147780",
+    "tmdb": 64447
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 1,
+  "total_episodes": 8,
+  "genres": [
+    "Drama",
+    "Fantasy",
+    "Horror"
+  ],
+  "is_adult": false,
+  "countries": [
+    "US"
+  ]
+}

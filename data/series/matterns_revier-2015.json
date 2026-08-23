@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "id": "s_matterns_revier_2015",
+  "title": "Matterns Revier",
+  "start_year": 2015,
+  "end_year": null,
+  "external_ids": {
+    "wikidata": "Q63380897",
+    "imdb": "tt5315176",
+    "tmdb": 122953
+  },
+  "last_updated": "2026-08-23",
+  "total_episodes": 8,
+  "genres": [
+    "Comedy"
+  ],
+  "is_adult": false,
+  "countries": [
+    "DE"
+  ]
+}

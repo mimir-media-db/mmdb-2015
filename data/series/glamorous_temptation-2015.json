@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "id": "s_glamorous_temptation_2015",
+  "title": "Glamorous Temptation",
+  "start_year": 2015,
+  "end_year": 2016,
+  "external_ids": {
+    "wikidata": "Q20830210",
+    "imdb": "tt5129048",
+    "tmdb": 64020
+  },
+  "last_updated": "2026-08-23",
+  "total_episodes": 50,
+  "genres": [
+    "Drama",
+    "Romance"
+  ],
+  "is_adult": false,
+  "countries": [
+    "KR"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "id": "s_winter_2015",
+  "title": "Winter",
+  "start_year": 2015,
+  "end_year": 2015,
+  "external_ids": {
+    "wikidata": "Q18712629",
+    "imdb": "tt4397640",
+    "tmdb": 62050
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 1,
+  "total_episodes": 6,
+  "genres": [
+    "Crime"
+  ],
+  "is_adult": false,
+  "countries": [
+    "AU"
+  ]
+}

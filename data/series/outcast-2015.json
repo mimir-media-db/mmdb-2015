@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "id": "s_outcast_2015",
+  "title": "The Outcast",
+  "start_year": 2015,
+  "end_year": 2015,
+  "external_ids": {
+    "wikidata": "Q20713401",
+    "imdb": "tt1585275",
+    "tmdb": 63224
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 1,
+  "total_episodes": 2,
+  "genres": [
+    "Drama"
+  ],
+  "is_adult": false,
+  "countries": [
+    "GB"
+  ]
+}

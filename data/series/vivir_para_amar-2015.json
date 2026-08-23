@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "id": "s_vivir_para_amar_2015",
+  "title": "Vivir para amar",
+  "start_year": 2015,
+  "end_year": 2016,
+  "external_ids": {
+    "wikidata": "Q20907609",
+    "imdb": "tt5302322"
+  },
+  "last_updated": "2026-08-23",
+  "total_episodes": 80,
+  "is_adult": false,
+  "countries": [
+    "VE"
+  ]
+}

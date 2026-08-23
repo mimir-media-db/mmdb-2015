@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "id": "s_i_love_paraisopolis_2015",
+  "title": "I Love Paraisópolis",
+  "start_year": 2015,
+  "end_year": 2015,
+  "external_ids": {
+    "wikidata": "Q19897719",
+    "imdb": "tt4778408",
+    "tmdb": 84840
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 1,
+  "total_episodes": 154,
+  "genres": [
+    "Comedy",
+    "Drama",
+    "Romance"
+  ],
+  "is_adult": false,
+  "countries": [
+    "BR"
+  ]
+}

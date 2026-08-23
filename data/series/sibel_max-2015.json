@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "id": "s_sibel_max_2015",
+  "title": "Sibel & Max",
+  "start_year": 2015,
+  "end_year": null,
+  "external_ids": {
+    "wikidata": "Q18717803",
+    "imdb": "tt4310226",
+    "tmdb": 66675
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 2,
+  "total_episodes": 24,
+  "genres": [
+    "Comedy"
+  ],
+  "is_adult": false,
+  "countries": [
+    "DE"
+  ]
+}

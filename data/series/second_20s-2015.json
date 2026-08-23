@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "id": "s_second_20s_2015",
+  "title": "Second 20s",
+  "start_year": 2015,
+  "end_year": 2015,
+  "external_ids": {
+    "wikidata": "Q20686234",
+    "imdb": "tt4984004",
+    "tmdb": 63529
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 1,
+  "total_episodes": 16,
+  "genres": [
+    "Drama"
+  ],
+  "is_adult": false,
+  "countries": [
+    "KR"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "id": "s_ossit_hob_2015",
+  "title": "Ossit Hob",
+  "start_year": 2015,
+  "end_year": 2014,
+  "external_ids": {
+    "wikidata": "Q130610240"
+  },
+  "last_updated": "2026-08-23",
+  "countries": [
+    "LB"
+  ]
+}

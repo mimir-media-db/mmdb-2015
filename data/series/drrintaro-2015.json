@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "id": "s_drrintaro_2015",
+  "title": "Dr.Rintarō",
+  "start_year": 2015,
+  "end_year": 2014,
+  "external_ids": {
+    "wikidata": "Q19360344",
+    "imdb": "tt4402162",
+    "tmdb": 82232
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 1,
+  "total_episodes": 10,
+  "genres": [
+    "Drama"
+  ],
+  "is_adult": false,
+  "countries": [
+    "JP"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "id": "s_historia_de_un_clan_2015",
+  "title": "Historia de un clan",
+  "start_year": 2015,
+  "end_year": 2015,
+  "external_ids": {
+    "wikidata": "Q20967638",
+    "imdb": "tt5056538",
+    "tmdb": 64237
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 1,
+  "total_episodes": 11,
+  "genres": [
+    "Biography",
+    "Crime",
+    "Drama"
+  ],
+  "is_adult": false,
+  "countries": [
+    "AR"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "id": "s_agent_carter_2015",
+  "title": "Agent Carter",
+  "start_year": 2015,
+  "end_year": 2016,
+  "external_ids": {
+    "wikidata": "Q16860023",
+    "imdb": "tt3475734",
+    "tmdb": 61550
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 2,
+  "total_episodes": 18,
+  "genres": [
+    "Action",
+    "Adventure",
+    "Crime"
+  ],
+  "is_adult": false,
+  "countries": [
+    "US"
+  ]
+}

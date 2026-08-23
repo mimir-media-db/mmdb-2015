@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "id": "s_murder_made_me_famous_2015",
+  "title": "Murder Made Me Famous",
+  "start_year": 2015,
+  "end_year": null,
+  "external_ids": {
+    "wikidata": "Q41904275",
+    "imdb": "tt4833364",
+    "tmdb": 71549
+  },
+  "last_updated": "2026-08-23",
+  "genres": [
+    "Biography",
+    "Crime",
+    "Documentary"
+  ],
+  "is_adult": false,
+  "countries": [
+    "US"
+  ]
+}

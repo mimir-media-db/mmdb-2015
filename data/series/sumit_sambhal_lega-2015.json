@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "id": "s_sumit_sambhal_lega_2015",
+  "title": "Sumit Sambhal Lega",
+  "start_year": 2015,
+  "end_year": 2016,
+  "external_ids": {
+    "wikidata": "Q20642733",
+    "imdb": "tt5282604",
+    "tmdb": 115765
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 1,
+  "total_episodes": 108,
+  "genres": [
+    "Comedy"
+  ],
+  "is_adult": false,
+  "countries": [
+    "IN"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "id": "s_la_familia_2014",
+  "title": "La Familia",
+  "start_year": 2014,
+  "end_year": 2019,
+  "external_ids": {
+    "wikidata": "Q25491074",
+    "imdb": "tt7156002",
+    "tmdb": 90875
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 2,
+  "total_episodes": 30,
+  "genres": [
+    "Comedy"
+  ],
+  "is_adult": false,
+  "countries": [
+    "IL"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "id": "s_global_conversations_2015",
+  "title": "Global Conversations",
+  "start_year": 2015,
+  "end_year": 2016,
+  "external_ids": {
+    "wikidata": "Q19627435"
+  },
+  "last_updated": "2026-08-23",
+  "countries": [
+    "PH"
+  ]
+}

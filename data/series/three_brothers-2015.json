@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "s_three_brothers_2015",
+  "title": "Three Brothers",
+  "start_year": 2015,
+  "end_year": null,
+  "external_ids": {
+    "wikidata": "Q21468031"
+  },
+  "last_updated": "2026-08-23",
+  "genres": [
+    "drama television series"
+  ],
+  "is_adult": false,
+  "countries": [
+    "JP"
+  ]
+}

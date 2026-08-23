@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "id": "s_viddil_44_2015",
+  "title": "Viddil 44",
+  "start_year": 2015,
+  "end_year": 2015,
+  "external_ids": {
+    "wikidata": "Q56357827",
+    "imdb": "tt9494562",
+    "tmdb": 247707
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 4,
+  "total_episodes": 108,
+  "genres": [
+    "Crime"
+  ],
+  "is_adult": false,
+  "countries": [
+    "UA"
+  ]
+}

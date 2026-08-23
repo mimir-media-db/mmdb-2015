@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "id": "s_hive_minds_2015",
+  "title": "Hive Minds",
+  "start_year": 2015,
+  "end_year": 2016,
+  "external_ids": {
+    "wikidata": "Q20711607",
+    "imdb": "tt4950502"
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 2,
+  "total_episodes": 13,
+  "genres": [
+    "Game-Show"
+  ],
+  "is_adult": false,
+  "countries": [
+    "GB"
+  ]
+}

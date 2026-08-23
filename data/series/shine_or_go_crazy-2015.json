@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "id": "s_shine_or_go_crazy_2015",
+  "title": "Shine or Go Crazy",
+  "start_year": 2015,
+  "end_year": 2015,
+  "external_ids": {
+    "wikidata": "Q18697664",
+    "imdb": "tt4412610",
+    "tmdb": 62299
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 1,
+  "total_episodes": 24,
+  "genres": [
+    "Drama",
+    "Fantasy",
+    "Romance"
+  ],
+  "is_adult": false,
+  "countries": [
+    "KR"
+  ]
+}

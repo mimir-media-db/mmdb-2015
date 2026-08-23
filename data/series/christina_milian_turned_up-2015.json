@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "id": "s_christina_milian_turned_up_2015",
+  "title": "Christina Milian Turned Up",
+  "start_year": 2015,
+  "end_year": 2016,
+  "external_ids": {
+    "wikidata": "Q19263565",
+    "imdb": "tt4283680",
+    "tmdb": 62012
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 2,
+  "total_episodes": 6,
+  "genres": [
+    "Reality-TV"
+  ],
+  "is_adult": false,
+  "countries": [
+    "US"
+  ]
+}

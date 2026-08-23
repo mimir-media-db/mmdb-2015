@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "id": "s_return_of_hwang_geumbok_2015",
+  "title": "The Return of Hwang Geum-bok",
+  "start_year": 2015,
+  "end_year": 2015,
+  "external_ids": {
+    "wikidata": "Q19598787",
+    "imdb": "tt5688566",
+    "tmdb": 95657
+  },
+  "last_updated": "2026-08-23",
+  "total_episodes": 125,
+  "genres": [
+    "Crime",
+    "Drama",
+    "Family"
+  ],
+  "is_adult": false,
+  "countries": [
+    "KR"
+  ]
+}

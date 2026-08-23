@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "id": "s_friday_show_2015",
+  "title": "The Friday Show",
+  "start_year": 2015,
+  "end_year": null,
+  "external_ids": {
+    "wikidata": "Q19879908"
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 2,
+  "countries": [
+    "AU"
+  ]
+}

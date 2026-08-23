@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "id": "s_kabuki_mono_keiji_2015",
+  "title": "Kabuki Mono Keiji",
+  "start_year": 2015,
+  "end_year": 2015,
+  "external_ids": {
+    "wikidata": "Q20043695",
+    "imdb": "tt4365472",
+    "tmdb": 111137
+  },
+  "last_updated": "2026-08-23",
+  "total_episodes": 11,
+  "genres": [
+    "Drama"
+  ],
+  "is_adult": false,
+  "countries": [
+    "JP"
+  ]
+}

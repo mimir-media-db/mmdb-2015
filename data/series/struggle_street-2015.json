@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "id": "s_struggle_street_2015",
+  "title": "Struggle Street",
+  "start_year": 2015,
+  "end_year": null,
+  "external_ids": {
+    "wikidata": "Q19879577",
+    "imdb": "tt7728010",
+    "tmdb": 66814
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 1,
+  "total_episodes": 3,
+  "genres": [
+    "Documentary"
+  ],
+  "is_adult": false,
+  "countries": [
+    "AU"
+  ]
+}

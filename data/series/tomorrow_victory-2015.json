@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "id": "s_tomorrow_victory_2015",
+  "title": "Tomorrow Victory",
+  "start_year": 2015,
+  "end_year": 2016,
+  "external_ids": {
+    "wikidata": "Q21057757",
+    "tmdb": 155671
+  },
+  "last_updated": "2026-08-23",
+  "total_episodes": 130,
+  "genres": [
+    "drama",
+    "drama television series"
+  ],
+  "is_adult": false,
+  "countries": [
+    "KR"
+  ]
+}

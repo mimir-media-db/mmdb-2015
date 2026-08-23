@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "id": "s_brothers_united_2015",
+  "title": "Brothers United",
+  "start_year": 2015,
+  "end_year": 2017,
+  "external_ids": {
+    "wikidata": "Q18435012",
+    "imdb": "tt3542324",
+    "tmdb": 64533
+  },
+  "last_updated": "2026-08-23",
+  "total_episodes": 20,
+  "genres": [
+    "Drama",
+    "Sport"
+  ],
+  "is_adult": false,
+  "countries": [
+    "BE"
+  ]
+}

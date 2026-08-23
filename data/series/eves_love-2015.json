@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "id": "s_eves_love_2015",
+  "title": "Eve's Love",
+  "start_year": 2015,
+  "end_year": 2015,
+  "external_ids": {
+    "wikidata": "Q19940802",
+    "imdb": "tt5617878",
+    "tmdb": 222258
+  },
+  "last_updated": "2026-08-23",
+  "total_episodes": 120,
+  "genres": [
+    "Drama",
+    "Romance"
+  ],
+  "is_adult": false,
+  "countries": [
+    "KR"
+  ]
+}

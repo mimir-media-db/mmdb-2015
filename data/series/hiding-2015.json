@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "id": "s_hiding_2015",
+  "title": "Hiding",
+  "start_year": 2015,
+  "end_year": 2015,
+  "external_ids": {
+    "wikidata": "Q17633724",
+    "imdb": "tt3958652",
+    "tmdb": 61985
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 1,
+  "total_episodes": 8,
+  "genres": [
+    "Drama"
+  ],
+  "is_adult": false,
+  "countries": [
+    "AU"
+  ]
+}

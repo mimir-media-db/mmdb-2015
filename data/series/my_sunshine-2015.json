@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "id": "s_my_sunshine_2015",
+  "title": "My Sunshine",
+  "start_year": 2015,
+  "end_year": 2015,
+  "external_ids": {
+    "wikidata": "Q17498907",
+    "imdb": "tt6131630",
+    "tmdb": 62152
+  },
+  "last_updated": "2026-08-23",
+  "total_episodes": 32,
+  "genres": [
+    "Romance"
+  ],
+  "is_adult": false,
+  "countries": [
+    "CN"
+  ]
+}

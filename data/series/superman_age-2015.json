@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "id": "s_superman_age_2015",
+  "title": "Superman Age",
+  "start_year": 2015,
+  "end_year": 2015,
+  "external_ids": {
+    "wikidata": "Q19754281",
+    "tmdb": 137745
+  },
+  "last_updated": "2026-08-23",
+  "total_episodes": 13,
+  "genres": [
+    "comedy",
+    "drama television series"
+  ],
+  "is_adult": false,
+  "countries": [
+    "KR"
+  ]
+}

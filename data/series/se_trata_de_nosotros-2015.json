@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "id": "s_se_trata_de_nosotros_2015",
+  "title": "Se trata de nosotros",
+  "start_year": 2015,
+  "end_year": 2015,
+  "external_ids": {
+    "wikidata": "Q107332550",
+    "imdb": "tt4835476"
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 1,
+  "total_episodes": 8,
+  "genres": [
+    "Crime",
+    "Drama",
+    "Thriller"
+  ],
+  "is_adult": false,
+  "countries": [
+    "AR"
+  ]
+}

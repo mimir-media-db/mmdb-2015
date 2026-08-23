@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "id": "s_kingin_with_tyga_2015",
+  "title": "Kingin' with Tyga",
+  "start_year": 2015,
+  "end_year": 2016,
+  "external_ids": {
+    "wikidata": "Q20714347",
+    "imdb": "tt4960916",
+    "tmdb": 67400
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 1,
+  "total_episodes": 6,
+  "genres": [
+    "Reality-TV"
+  ],
+  "is_adult": false,
+  "countries": [
+    "US"
+  ]
+}

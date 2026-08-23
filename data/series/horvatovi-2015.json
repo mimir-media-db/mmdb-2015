@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "id": "s_horvatovi_2015",
+  "title": "Horvatovi",
+  "start_year": 2015,
+  "end_year": 2016,
+  "external_ids": {
+    "wikidata": "Q20310134",
+    "imdb": "tt4526354",
+    "tmdb": 78963
+  },
+  "last_updated": "2026-08-23",
+  "total_episodes": 70,
+  "genres": [
+    "Comedy",
+    "Family"
+  ],
+  "is_adult": false,
+  "countries": [
+    "HR"
+  ]
+}

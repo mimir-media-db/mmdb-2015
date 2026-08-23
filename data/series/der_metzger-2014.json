@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "id": "s_der_metzger_2014",
+  "title": "Der Metzger",
+  "start_year": 2014,
+  "end_year": 2014,
+  "external_ids": {
+    "wikidata": "Q19971306"
+  },
+  "last_updated": "2026-08-23",
+  "total_episodes": 2,
+  "genres": [
+    "crime television program"
+  ],
+  "is_adult": false,
+  "countries": [
+    "AT"
+  ]
+}

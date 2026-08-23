@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "id": "s_jorden_runt_pa_6_steg_2015",
+  "title": "Jorden runt på 6 steg",
+  "start_year": 2015,
+  "end_year": null,
+  "external_ids": {
+    "wikidata": "Q21078133",
+    "imdb": "tt5037754",
+    "tmdb": 63999
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 2,
+  "total_episodes": 3,
+  "genres": [
+    "Reality-TV"
+  ],
+  "is_adult": false,
+  "countries": [
+    "SE"
+  ]
+}

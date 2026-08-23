@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "id": "s_good_cop_2015",
+  "title": "The Good Cop",
+  "start_year": 2015,
+  "end_year": 2016,
+  "external_ids": {
+    "wikidata": "Q25492570",
+    "imdb": "tt6070434",
+    "tmdb": 85308
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 3,
+  "total_episodes": 45,
+  "genres": [
+    "Comedy"
+  ],
+  "is_adult": false,
+  "countries": [
+    "IL"
+  ]
+}

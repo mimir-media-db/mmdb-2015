@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "id": "s_mornings_with_maria_2015",
+  "title": "Mornings with Maria",
+  "start_year": 2015,
+  "end_year": null,
+  "external_ids": {
+    "wikidata": "Q26964753"
+  },
+  "last_updated": "2026-08-23",
+  "genres": [
+    "news",
+    "talk show"
+  ],
+  "is_adult": false,
+  "countries": [
+    "US"
+  ]
+}

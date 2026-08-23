@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "id": "s_100_day_bach_2014",
+  "title": "100 Day Bach",
+  "start_year": 2014,
+  "end_year": null,
+  "external_ids": {
+    "wikidata": "Q21065411",
+    "imdb": "tt5039896"
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 1,
+  "total_episodes": 8,
+  "genres": [
+    "Reality-TV"
+  ],
+  "is_adult": false,
+  "countries": [
+    "NZ"
+  ]
+}

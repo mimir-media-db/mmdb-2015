@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "s_hot_brain_problematic_men_2015",
+  "title": "Hot Brain: Problematic Men",
+  "start_year": 2015,
+  "end_year": null,
+  "external_ids": {
+    "wikidata": "Q19483688"
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 3,
+  "total_episodes": 224,
+  "genres": [
+    "variety show"
+  ],
+  "is_adult": false,
+  "countries": [
+    "KR"
+  ]
+}

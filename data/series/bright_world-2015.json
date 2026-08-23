@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "id": "s_bright_world_2015",
+  "title": "A Bright World",
+  "start_year": 2015,
+  "end_year": null,
+  "external_ids": {
+    "wikidata": "Q19766117"
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 1,
+  "genres": [
+    "talk show"
+  ],
+  "is_adult": false,
+  "countries": [
+    "CN"
+  ]
+}

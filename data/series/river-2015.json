@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "id": "s_river_2015",
+  "title": "River",
+  "start_year": 2015,
+  "end_year": 2015,
+  "external_ids": {
+    "wikidata": "Q17104024",
+    "imdb": "tt4258440",
+    "tmdb": 64158
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 1,
+  "total_episodes": 6,
+  "genres": [
+    "Crime",
+    "Drama",
+    "Mystery"
+  ],
+  "is_adult": false,
+  "countries": [
+    "GB"
+  ]
+}

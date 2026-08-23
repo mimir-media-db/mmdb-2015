@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "id": "s_stadte_am_meer_2015",
+  "title": "Städte am Meer",
+  "start_year": 2015,
+  "end_year": null,
+  "external_ids": {
+    "wikidata": "Q111572492",
+    "imdb": "tt15270940"
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 2,
+  "total_episodes": 10,
+  "is_adult": false,
+  "countries": [
+    "DE"
+  ]
+}

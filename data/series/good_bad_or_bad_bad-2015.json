@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "id": "s_good_bad_or_bad_bad_2015",
+  "title": "Good Bad or Bad Bad",
+  "start_year": 2015,
+  "end_year": null,
+  "external_ids": {
+    "wikidata": "Q123998152",
+    "imdb": "tt10573592"
+  },
+  "last_updated": "2026-08-23",
+  "total_episodes": 188,
+  "genres": [
+    "Comedy",
+    "Talk-Show"
+  ],
+  "is_adult": false,
+  "countries": [
+    "US"
+  ]
+}

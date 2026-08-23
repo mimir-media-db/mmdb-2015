@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "id": "s_all_is_well_2015",
+  "title": "All is Well",
+  "start_year": 2015,
+  "end_year": 2016,
+  "external_ids": {
+    "wikidata": "Q20738503",
+    "tmdb": 197552
+  },
+  "last_updated": "2026-08-23",
+  "total_episodes": 102,
+  "genres": [
+    "drama",
+    "drama television series"
+  ],
+  "is_adult": false,
+  "countries": [
+    "KR"
+  ]
+}

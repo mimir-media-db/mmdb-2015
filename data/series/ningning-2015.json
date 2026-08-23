@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "id": "s_ningning_2015",
+  "title": "Ningning",
+  "start_year": 2015,
+  "end_year": 2016,
+  "external_ids": {
+    "wikidata": "Q20648125",
+    "imdb": "tt5011034",
+    "tmdb": 202285
+  },
+  "last_updated": "2026-08-23",
+  "total_episodes": 125,
+  "genres": [
+    "Comedy",
+    "Drama",
+    "Family"
+  ],
+  "is_adult": false,
+  "countries": [
+    "PH"
+  ]
+}

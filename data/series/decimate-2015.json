@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "id": "s_decimate_2015",
+  "title": "Decimate",
+  "start_year": 2015,
+  "end_year": 2016,
+  "external_ids": {
+    "wikidata": "Q19824624",
+    "imdb": "tt4624930",
+    "tmdb": 286048
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 3,
+  "total_episodes": 50,
+  "genres": [
+    "Game-Show"
+  ],
+  "is_adult": false,
+  "countries": [
+    "GB"
+  ]
+}

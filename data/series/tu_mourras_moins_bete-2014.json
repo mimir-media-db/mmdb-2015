@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "id": "s_tu_mourras_moins_bete_2014",
+  "title": "Tu mourras moins bête...",
+  "start_year": 2014,
+  "end_year": null,
+  "external_ids": {
+    "wikidata": "Q25395332",
+    "imdb": "tt5338680",
+    "tmdb": 65477
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 4,
+  "total_episodes": 120,
+  "genres": [
+    "Animation",
+    "Comedy",
+    "Short"
+  ],
+  "is_adult": false,
+  "countries": [
+    "FR"
+  ]
+}

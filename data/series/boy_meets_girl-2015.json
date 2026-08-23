@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "id": "s_boy_meets_girl_2015",
+  "title": "Boy Meets Girl",
+  "start_year": 2015,
+  "end_year": null,
+  "external_ids": {
+    "wikidata": "Q19871429",
+    "imdb": "tt5000634",
+    "tmdb": 63851
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 2,
+  "total_episodes": 6,
+  "genres": [
+    "Comedy",
+    "Romance"
+  ],
+  "is_adult": false,
+  "countries": [
+    "GB"
+  ]
+}

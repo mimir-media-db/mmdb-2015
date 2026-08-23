@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "id": "s_repeat_after_me_2015",
+  "title": "Repeat After Me",
+  "start_year": 2015,
+  "end_year": 2015,
+  "external_ids": {
+    "wikidata": "Q19320991",
+    "imdb": "tt4529032",
+    "tmdb": 62322
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 1,
+  "total_episodes": 8,
+  "is_adult": false,
+  "countries": [
+    "US"
+  ]
+}

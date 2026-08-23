@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "id": "s_startalk_2015",
+  "title": "StarTalk",
+  "start_year": 2015,
+  "end_year": null,
+  "external_ids": {
+    "wikidata": "Q19848664",
+    "imdb": "tt4634294",
+    "tmdb": 64711
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 5,
+  "total_episodes": 20,
+  "genres": [
+    "Talk-Show"
+  ],
+  "is_adult": false,
+  "countries": [
+    "US"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "id": "s_carlos_rey_emperador_2015",
+  "title": "Carlos, rey emperador",
+  "start_year": 2015,
+  "end_year": 2016,
+  "external_ids": {
+    "wikidata": "Q20968181",
+    "imdb": "tt4418020",
+    "tmdb": 63756
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 1,
+  "total_episodes": 17,
+  "genres": [
+    "Biography",
+    "Drama",
+    "History"
+  ],
+  "is_adult": false,
+  "countries": [
+    "ES"
+  ]
+}

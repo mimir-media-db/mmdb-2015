@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "id": "s_top_coppers_2015",
+  "title": "Top Coppers",
+  "start_year": 2015,
+  "end_year": null,
+  "external_ids": {
+    "wikidata": "Q20899636",
+    "imdb": "tt4961788",
+    "tmdb": 63677
+  },
+  "last_updated": "2026-08-23",
+  "total_seasons": 1,
+  "total_episodes": 6,
+  "genres": [
+    "Comedy"
+  ],
+  "is_adult": false,
+  "countries": [
+    "GB"
+  ]
+}

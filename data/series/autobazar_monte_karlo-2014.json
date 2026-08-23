@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "id": "s_autobazar_monte_karlo_2014",
+  "title": "Autobazar Monte Karlo",
+  "start_year": 2014,
+  "end_year": null,
+  "external_ids": {
+    "wikidata": "Q102382558",
+    "imdb": "tt5170508",
+    "tmdb": 65559
+  },
+  "last_updated": "2026-08-23",
+  "genres": [
+    "Comedy"
+  ],
+  "is_adult": false,
+  "countries": [
+    "CZ"
+  ]
+}
