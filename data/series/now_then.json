@@ -7,5 +7,9 @@
   "external_ids": {
     "wikidata": "Q26898061"
   },
-  "last_updated": "2026-08-17"
+  "last_updated": "2026-08-23",
+  "genres": [
+    "music television"
+  ],
+  "is_adult": false
 }

@@ -9,6 +9,12 @@
     "imdb": "tt4062270",
     "tmdb": 480734
   },
-  "last_updated": "2026-08-17",
-  "release_date": "2015-01-23"
+  "last_updated": "2026-08-23",
+  "release_date": "2015-01-23",
+  "genres": [
+    "Animation",
+    "Family",
+    "Fantasy"
+  ],
+  "is_adult": false
 }

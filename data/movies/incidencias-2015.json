@@ -9,7 +9,11 @@
     "imdb": "tt3169832",
     "tmdb": 347669
   },
-  "last_updated": "2026-08-17",
+  "last_updated": "2026-08-23",
   "release_date": "2015-12-31",
-  "runtime_minutes": 87
+  "runtime_minutes": 87,
+  "genres": [
+    "Comedy"
+  ],
+  "is_adult": false
 }

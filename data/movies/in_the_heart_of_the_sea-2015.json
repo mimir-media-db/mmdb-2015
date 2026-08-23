@@ -9,7 +9,13 @@
     "imdb": "tt1390411",
     "tmdb": 205775
   },
-  "last_updated": "2026-08-17",
+  "last_updated": "2026-08-23",
   "release_date": "2015-12-03",
-  "runtime_minutes": 121
+  "runtime_minutes": 121,
+  "genres": [
+    "Action",
+    "Adventure",
+    "Biography"
+  ],
+  "is_adult": false
 }

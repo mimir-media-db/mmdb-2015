@@ -9,7 +9,13 @@
     "imdb": "tt7453862",
     "tmdb": 99840
   },
-  "last_updated": "2026-08-17",
+  "last_updated": "2026-08-23",
   "total_seasons": 1,
-  "total_episodes": 628
+  "total_episodes": 628,
+  "genres": [
+    "Family",
+    "Fantasy",
+    "War"
+  ],
+  "is_adult": false
 }

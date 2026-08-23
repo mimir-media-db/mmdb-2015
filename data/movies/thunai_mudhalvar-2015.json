@@ -8,6 +8,10 @@
     "wikidata": "Q21428174",
     "tmdb": 337653
   },
-  "last_updated": "2026-08-17",
-  "release_date": "2015-04-10"
+  "last_updated": "2026-08-23",
+  "release_date": "2015-04-10",
+  "genres": [
+    "political film"
+  ],
+  "is_adult": false
 }

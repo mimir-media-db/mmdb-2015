@@ -8,6 +8,11 @@
     "wikidata": "Q21401818",
     "tmdb": 1322701
   },
-  "last_updated": "2026-08-17",
-  "release_date": "2015-11-06"
+  "last_updated": "2026-08-23",
+  "release_date": "2015-11-06",
+  "genres": [
+    "Horror",
+    "Romantic Comedy"
+  ],
+  "is_adult": false
 }

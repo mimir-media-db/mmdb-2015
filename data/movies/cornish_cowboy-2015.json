@@ -9,6 +9,12 @@
     "imdb": "tt4428868",
     "tmdb": 450282
   },
-  "last_updated": "2026-08-17",
-  "release_date": "2015-05-13"
+  "last_updated": "2026-08-23",
+  "release_date": "2015-05-13",
+  "genres": [
+    "Biography",
+    "Documentary",
+    "Family"
+  ],
+  "is_adult": false
 }

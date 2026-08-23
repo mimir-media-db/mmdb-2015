@@ -7,7 +7,11 @@
   "external_ids": {
     "wikidata": "Q29343298"
   },
-  "last_updated": "2026-08-17",
+  "last_updated": "2026-08-23",
   "release_date": "2015-01-15",
-  "runtime_minutes": 13
+  "runtime_minutes": 13,
+  "genres": [
+    "speculative fiction film"
+  ],
+  "is_adult": false
 }

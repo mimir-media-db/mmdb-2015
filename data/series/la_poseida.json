@@ -7,6 +7,10 @@
   "external_ids": {
     "wikidata": "Q19768419"
   },
-  "last_updated": "2026-08-17",
-  "total_episodes": 73
+  "last_updated": "2026-08-23",
+  "total_episodes": 73,
+  "genres": [
+    "telenovela"
+  ],
+  "is_adult": false
 }

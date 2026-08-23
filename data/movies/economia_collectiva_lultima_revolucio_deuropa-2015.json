@@ -9,6 +9,11 @@
     "imdb": "tt3775952",
     "tmdb": 1036905
   },
-  "last_updated": "2026-08-17",
-  "release_date": "2015-11-26"
+  "last_updated": "2026-08-23",
+  "release_date": "2015-11-26",
+  "genres": [
+    "Documentary",
+    "History"
+  ],
+  "is_adult": false
 }

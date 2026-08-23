@@ -9,7 +9,11 @@
     "imdb": "tt5370436",
     "tmdb": 334494
   },
-  "last_updated": "2026-08-17",
+  "last_updated": "2026-08-23",
   "release_date": "2015-03-09",
-  "runtime_minutes": 100
+  "runtime_minutes": 100,
+  "genres": [
+    "Adult"
+  ],
+  "is_adult": true
 }

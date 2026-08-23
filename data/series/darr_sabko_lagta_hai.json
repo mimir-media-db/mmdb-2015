@@ -9,7 +9,11 @@
     "imdb": "tt5680206",
     "tmdb": 124509
   },
-  "last_updated": "2026-08-17",
+  "last_updated": "2026-08-23",
   "total_seasons": 2,
-  "total_episodes": 15
+  "total_episodes": 15,
+  "genres": [
+    "Horror"
+  ],
+  "is_adult": false
 }

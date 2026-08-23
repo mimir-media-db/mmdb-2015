@@ -7,6 +7,11 @@
   "external_ids": {
     "wikidata": "Q20609650"
   },
-  "last_updated": "2026-08-17",
-  "release_date": "2015-04-22"
+  "last_updated": "2026-08-23",
+  "release_date": "2015-04-22",
+  "genres": [
+    "comedy",
+    "Comedy"
+  ],
+  "is_adult": false
 }

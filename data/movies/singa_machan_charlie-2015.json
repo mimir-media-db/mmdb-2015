@@ -8,6 +8,10 @@
     "wikidata": "Q28859394",
     "imdb": "tt9742732"
   },
-  "last_updated": "2026-08-17",
-  "release_date": "2015-12-30"
+  "last_updated": "2026-08-23",
+  "release_date": "2015-12-30",
+  "genres": [
+    "Comedy"
+  ],
+  "is_adult": false
 }

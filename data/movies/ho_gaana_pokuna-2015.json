@@ -9,6 +9,12 @@
     "imdb": "tt3555534",
     "tmdb": 422999
   },
-  "last_updated": "2026-08-17",
-  "release_date": "2015-12-11"
+  "last_updated": "2026-08-23",
+  "release_date": "2015-12-11",
+  "genres": [
+    "Drama",
+    "Family",
+    "Musical"
+  ],
+  "is_adult": false
 }

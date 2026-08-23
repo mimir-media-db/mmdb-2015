@@ -9,6 +9,11 @@
     "imdb": "tt4642386",
     "tmdb": 371815
   },
-  "last_updated": "2026-08-17",
-  "release_date": "2015-12-26"
+  "last_updated": "2026-08-23",
+  "release_date": "2015-12-26",
+  "genres": [
+    "Comedy",
+    "Horror"
+  ],
+  "is_adult": false
 }

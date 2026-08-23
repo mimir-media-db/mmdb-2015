@@ -9,7 +9,11 @@
     "imdb": "tt4594936",
     "tmdb": 338553
   },
-  "last_updated": "2026-08-17",
+  "last_updated": "2026-08-23",
   "release_date": "2015-01-01",
-  "runtime_minutes": 70
+  "runtime_minutes": 70,
+  "genres": [
+    "Drama"
+  ],
+  "is_adult": false
 }

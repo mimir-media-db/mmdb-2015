@@ -8,6 +8,11 @@
     "wikidata": "Q19794756",
     "tmdb": 484693
   },
-  "last_updated": "2026-08-17",
-  "release_date": "2015-03-26"
+  "last_updated": "2026-08-23",
+  "release_date": "2015-03-26",
+  "genres": [
+    "Drama",
+    "Adventure"
+  ],
+  "is_adult": false
 }

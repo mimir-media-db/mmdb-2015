@@ -9,7 +9,13 @@
     "imdb": "tt4177064",
     "tmdb": 332316
   },
-  "last_updated": "2026-08-17",
+  "last_updated": "2026-08-23",
   "release_date": "2015-03-21",
-  "runtime_minutes": 117
+  "runtime_minutes": 117,
+  "genres": [
+    "Adult",
+    "Comedy",
+    "Sci-Fi"
+  ],
+  "is_adult": true
 }

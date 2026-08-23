@@ -9,6 +9,12 @@
     "imdb": "tt3233418",
     "tmdb": 264337
   },
-  "last_updated": "2026-08-17",
-  "release_date": "2015-01-16"
+  "last_updated": "2026-08-23",
+  "release_date": "2015-01-16",
+  "genres": [
+    "Biography",
+    "Drama",
+    "History"
+  ],
+  "is_adult": false
 }

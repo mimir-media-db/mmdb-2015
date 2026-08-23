@@ -9,7 +9,11 @@
     "imdb": "tt4080012",
     "tmdb": 331461
   },
-  "last_updated": "2026-08-17",
+  "last_updated": "2026-08-23",
   "release_date": "2015-04-21",
-  "runtime_minutes": 102
+  "runtime_minutes": 102,
+  "genres": [
+    "Thriller"
+  ],
+  "is_adult": false
 }

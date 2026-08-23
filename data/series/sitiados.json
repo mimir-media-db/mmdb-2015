@@ -7,7 +7,11 @@
   "external_ids": {
     "wikidata": "Q17630343"
   },
-  "last_updated": "2026-08-17",
+  "last_updated": "2026-08-23",
   "total_seasons": 3,
-  "total_episodes": 8
+  "total_episodes": 8,
+  "genres": [
+    "drama"
+  ],
+  "is_adult": false
 }

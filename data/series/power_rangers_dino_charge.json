@@ -8,7 +8,13 @@
     "wikidata": "Q15731300",
     "imdb": "tt3521854"
   },
-  "last_updated": "2026-08-17",
+  "last_updated": "2026-08-23",
   "total_seasons": 2,
-  "total_episodes": 44
+  "total_episodes": 44,
+  "genres": [
+    "Action",
+    "Adventure",
+    "Family"
+  ],
+  "is_adult": false
 }

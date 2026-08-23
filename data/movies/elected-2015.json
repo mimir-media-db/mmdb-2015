@@ -8,6 +8,10 @@
     "wikidata": "Q21174964",
     "imdb": "tt4586702"
   },
-  "last_updated": "2026-08-17",
-  "release_date": "2015-11-05"
+  "last_updated": "2026-08-23",
+  "release_date": "2015-11-05",
+  "genres": [
+    "Documentary"
+  ],
+  "is_adult": false
 }

@@ -9,7 +9,12 @@
     "imdb": "tt3324302",
     "tmdb": 353324
   },
-  "last_updated": "2026-08-17",
+  "last_updated": "2026-08-23",
   "release_date": "2015-01-01",
-  "runtime_minutes": 120
+  "runtime_minutes": 120,
+  "genres": [
+    "Drama",
+    "Sport"
+  ],
+  "is_adult": false
 }

@@ -9,5 +9,10 @@
     "imdb": "tt4309236",
     "tmdb": 62118
   },
-  "last_updated": "2026-08-17"
+  "last_updated": "2026-08-23",
+  "genres": [
+    "Comedy",
+    "Music"
+  ],
+  "is_adult": false
 }

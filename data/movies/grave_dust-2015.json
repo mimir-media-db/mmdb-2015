@@ -8,6 +8,10 @@
     "wikidata": "Q20751344",
     "imdb": "tt5472846"
   },
-  "last_updated": "2026-08-17",
-  "release_date": "2015-05-29"
+  "last_updated": "2026-08-23",
+  "release_date": "2015-05-29",
+  "genres": [
+    "Horror"
+  ],
+  "is_adult": false
 }

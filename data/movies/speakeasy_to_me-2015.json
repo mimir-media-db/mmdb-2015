@@ -8,6 +8,11 @@
     "wikidata": "Q20022662",
     "imdb": "tt3598848"
   },
-  "last_updated": "2026-08-17",
-  "release_date": "2015-01-01"
+  "last_updated": "2026-08-23",
+  "release_date": "2015-01-01",
+  "genres": [
+    "Musical",
+    "Short"
+  ],
+  "is_adult": false
 }

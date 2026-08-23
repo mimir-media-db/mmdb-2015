@@ -9,7 +9,12 @@
     "imdb": "tt3150574",
     "tmdb": 233490
   },
-  "last_updated": "2026-08-17",
+  "last_updated": "2026-08-23",
   "release_date": "2015-07-07",
-  "runtime_minutes": 94
+  "runtime_minutes": 94,
+  "genres": [
+    "Action",
+    "Family"
+  ],
+  "is_adult": false
 }

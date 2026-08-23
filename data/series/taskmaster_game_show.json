@@ -9,7 +9,12 @@
     "imdb": "tt4934214",
     "tmdb": 63404
   },
-  "last_updated": "2026-08-17",
+  "last_updated": "2026-08-23",
   "total_seasons": 22,
-  "total_episodes": 160
+  "total_episodes": 160,
+  "genres": [
+    "Comedy",
+    "Game-Show"
+  ],
+  "is_adult": false
 }

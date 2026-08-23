@@ -9,7 +9,12 @@
     "imdb": "tt3697842",
     "tmdb": 63770
   },
-  "last_updated": "2026-08-17",
+  "last_updated": "2026-08-23",
   "total_seasons": 11,
-  "total_episodes": 1801
+  "total_episodes": 1801,
+  "genres": [
+    "Comedy",
+    "Talk-Show"
+  ],
+  "is_adult": false
 }

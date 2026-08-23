@@ -7,7 +7,11 @@
   "external_ids": {
     "wikidata": "Q26963106"
   },
-  "last_updated": "2026-08-17",
+  "last_updated": "2026-08-23",
   "total_seasons": 5,
-  "total_episodes": 38
+  "total_episodes": 38,
+  "genres": [
+    "web series"
+  ],
+  "is_adult": false
 }

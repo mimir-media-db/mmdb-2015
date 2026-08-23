@@ -7,7 +7,11 @@
   "external_ids": {
     "wikidata": "Q20967676"
   },
-  "last_updated": "2026-08-17",
+  "last_updated": "2026-08-23",
   "total_seasons": 1,
-  "total_episodes": 26
+  "total_episodes": 26,
+  "genres": [
+    "reality television"
+  ],
+  "is_adult": false
 }

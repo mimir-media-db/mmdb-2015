@@ -8,6 +8,11 @@
     "wikidata": "Q123653007",
     "imdb": "tt6682750"
   },
-  "last_updated": "2026-08-17",
-  "release_date": "2015-05-22"
+  "last_updated": "2026-08-23",
+  "release_date": "2015-05-22",
+  "genres": [
+    "Drama",
+    "Romance"
+  ],
+  "is_adult": false
 }
